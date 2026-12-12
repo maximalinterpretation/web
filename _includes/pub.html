@@ -16,6 +16,7 @@
       {%- endif -%}
     </p>
     <p class="links">
+      {%- if p.lang and p.lang != page.lang %}<span class="tag">{% if p.lang == "cs" %}{{ t.in_czech }}{% else %}{{ t.in_english }}{% endif %}</span>{% endif -%}
       {%- if p.peer_reviewed %}<span class="tag">{{ t.peer_reviewed }}</span>{% endif -%}
       {%- if p.open_access %}<span class="tag">{{ t.open_access }}</span>{% endif -%}
       {%- if p.doi %}<a href="https://doi.org/{{ p.doi }}">DOI</a>{% endif -%}
@@ -23,6 +24,7 @@
       {%- if p.url %}<a href="{{ p.url }}">{% if p.type == "proceedings" %}{{ t.publisher_page }}{% else %}{{ t.journal_page }}{% endif %}</a>{% endif -%}
     </p>
     {%- unless include.short %}
+    {% include abstract.html x=p %}
     <details class="cite">
       <summary>{{ t.cite }}</summary>
       {%- capture ref -%}

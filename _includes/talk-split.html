@@ -1,0 +1,13 @@
+{%- comment -%}
+  Splits site.data.talks into `upcoming` (the date, or date_end, is today or later; soonest first)
+  and `past` (everything else, in the order of talks.yml). "Today" is the day the site was last built.
+{%- endcomment -%}
+{%- assign _today = site.time | date: "%Y%m%d" | plus: 0 -%}
+{%- assign upcoming = "" | split: "" -%}
+{%- assign past = "" | split: "" -%}
+{%- for _k in site.data.talks -%}
+  {%- assign _kd = 0 -%}
+  {%- if _k.date_end -%}{%- assign _kd = _k.date_end | date: "%Y%m%d" | plus: 0 -%}{%- elsif _k.date -%}{%- assign _kd = _k.date | date: "%Y%m%d" | plus: 0 -%}{%- endif -%}
+  {%- if _kd >= _today -%}{%- assign upcoming = upcoming | push: _k -%}{%- else -%}{%- assign past = past | push: _k -%}{%- endif -%}
+{%- endfor -%}
+{%- if upcoming.size > 1 -%}{%- assign upcoming = upcoming | sort: "date" -%}{%- endif -%}

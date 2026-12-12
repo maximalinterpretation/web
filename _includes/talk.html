@@ -1,6 +1,18 @@
+{%- comment -%}
+  One talk (include.k). Options: noyear=true hides the year column; short=true hides the abstract;
+  mark_upcoming=true adds an "Upcoming" tag to talks that have not taken place yet.
+{%- endcomment -%}
 {%- assign k = include.k -%}
 {%- assign ek = "event_" | append: page.lang -%}
 {%- assign pk = "place_" | append: page.lang -%}
+{%- assign has_abstract = false -%}{%- if k.abstract_en or k.abstract_cs -%}{%- assign has_abstract = true -%}{%- endif -%}
+{%- assign is_upcoming = false -%}
+{%- if include.mark_upcoming -%}
+  {%- assign _today = site.time | date: "%Y%m%d" | plus: 0 -%}
+  {%- assign _kd = 0 -%}
+  {%- if k.date_end -%}{%- assign _kd = k.date_end | date: "%Y%m%d" | plus: 0 -%}{%- elsif k.date -%}{%- assign _kd = k.date | date: "%Y%m%d" | plus: 0 -%}{%- endif -%}
+  {%- if _kd >= _today -%}{%- assign is_upcoming = true -%}{%- endif -%}
+{%- endif -%}
 <article class="item talk{% if include.noyear %} noyear{% endif %}">
   {%- unless include.noyear %}
   <p class="yr">{{ k.year }}</p>
@@ -13,16 +25,20 @@
     <p class="item-orig" lang="cs">{{ k.title_cs }}</p>
     {%- endif %}
     <p class="item-meta">
-      {{- t.talk_kinds[k.kind] }}, {{ k[ek] }}{% if k[pk] %}, {{ k[pk] }}{% endif %}{% if k.date %}, {% include date.html date=k.date %}{% endif %}.
+      {{- t.talk_kinds[k.kind] }}, {{ k[ek] }}{% if k[pk] %}, {{ k[pk] }}{% endif %}{% if k.date %}, {% include date.html date=k.date until=k.date_end %}{% endif %}.
     </p>
     {%- assign show_lang = false -%}
     {%- if page.lang == "en" and k.lang == "cs" %}{% assign show_lang = true %}{% endif -%}
     {%- if page.lang == "cs" and k.lang == "en" %}{% assign show_lang = true %}{% endif -%}
-    {%- if show_lang or k.url %}
+    {%- if show_lang or k.url or is_upcoming %}
     <p class="links">
+      {%- if is_upcoming %}<span class="tag tag-upcoming">{{ t.upcoming }}</span>{% endif -%}
       {%- if show_lang %}<span class="tag">{% if k.lang == "cs" %}{{ t.in_czech }}{% else %}{{ t.in_english }}{% endif %}</span>{% endif -%}
-      {%- if k.url %}<a href="{{ k.url }}">{{ t.abstract }}</a>{% endif -%}
+      {%- if k.url %}<a href="{{ k.url }}">{% if has_abstract %}{{ t.event_page }}{% else %}{{ t.abstract }}{% endif %}</a>{% endif -%}
     </p>
     {%- endif %}
+    {%- unless include.short %}
+    {% include abstract.html x=k %}
+    {%- endunless %}
   </div>
 </article>

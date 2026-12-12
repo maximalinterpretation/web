@@ -1,5 +1,4 @@
 {%- include root.html -%}
-{%- assign nav_cv = site.data.nav | where: "ref", "cv" | first -%}
 {%- assign nav_pubs = site.data.nav | where: "ref", "publications" | first -%}
 {%- assign nav_talks = site.data.nav | where: "ref", "talks" | first -%}
 {%- assign nav_blog = site.data.nav | where: "ref", "blog" | first -%}
@@ -14,8 +13,7 @@
       <h1>Petr Zapletal</h1>
       <p class="hero-lead">{{ page.hero_lead }}</p>
       <p class="hero-actions">
-        <a class="btn" href="{{ root }}{{ nav_cv[page.lang].url }}">{{ page.btn_cv }}</a>
-        <a class="btn ghost" href="{{ root }}{{ nav_pubs[page.lang].url }}">{{ nav_pubs[page.lang].label }}</a>
+        <a class="btn" href="{{ root }}{{ nav_pubs[page.lang].url }}">{{ nav_pubs[page.lang].label }}</a>
       </p>
       <ul class="hero-links" aria-label="{{ t.profiles }}">
         {%- for l in site.data.profile.links limit: 3 %}
@@ -74,9 +72,19 @@
         <h2>{{ page.h_talks }}</h2>
         <a class="more" href="{{ root }}{{ nav_talks[page.lang].url }}">{{ t.all_talks }} <span aria-hidden="true">→</span></a>
       </div>
+      {%- include talk-split.html %}
+      {%- if upcoming.size > 0 %}
+      <p class="list-label">{{ t.upcoming }}</p>
       <div class="items">
-        {%- for k in site.data.talks limit: 3 %}
-        {% include talk.html k=k %}
+        {%- for k in upcoming %}
+        {% include talk.html k=k short=true %}
+        {%- endfor %}
+      </div>
+      <p class="list-label">{{ t.recent }}</p>
+      {%- endif %}
+      <div class="items">
+        {%- for k in past limit: 3 %}
+        {% include talk.html k=k short=true %}
         {%- endfor %}
       </div>
     </div>

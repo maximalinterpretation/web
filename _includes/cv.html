@@ -64,7 +64,7 @@
   <h2>{{ page.h.talks }}</h2>
   <div class="items">
     {%- for k in site.data.talks %}
-    {% include talk.html k=k %}
+    {% include talk.html k=k short=true mark_upcoming=true %}
     {%- endfor %}
   </div>
 </section>

@@ -8,9 +8,9 @@ en:
   skip: Skip to content
   menu: Menu
   home: Home
-  role: Ph.D. student in Philosophy of Education
+  role: Ph.D. student in Philosophy
   affiliation: Charles University, Prague
-  description: Petr Zapletal, Ph.D. student in Philosophy of Education at Charles University in Prague. Epistemic injustice, social epistemology, critical theory.
+  description: Petr Zapletal, Ph.D. student in Philosophy at Charles University in Prague. Epistemic injustice, social epistemology, critical theory.
   photo_credit: "Photographs: Patrik Uhlíř"
   updated: Last updated
   rights: All rights reserved.
@@ -31,6 +31,10 @@ en:
   in_czech: in Czech
   in_english: in English
   abstract: Abstract
+  references: References
+  event_page: Event page
+  upcoming: Upcoming
+  recent: Recent
   peer_reviewed: Peer-reviewed
   pp: pp.
   ed: ed.
@@ -72,9 +76,9 @@ cs:
   skip: Přeskočit na obsah
   menu: Menu
   home: Úvod
-  role: Doktorand filosofie výchovy
+  role: Doktorand filosofie
   affiliation: Univerzita Karlova, Praha
-  description: Petr Zapletal, doktorand filosofie výchovy na Univerzitě Karlově v Praze. Epistemická nespravedlnost, sociální epistemologie, kritická teorie.
+  description: Petr Zapletal, doktorand filosofie na Univerzitě Karlově v Praze. Epistemická nespravedlnost, sociální epistemologie, kritická teorie.
   photo_credit: "Fotografie: Patrik Uhlíř"
   updated: Naposledy upraveno
   rights: Všechna práva vyhrazena.
@@ -95,6 +99,10 @@ cs:
   in_czech: česky
   in_english: anglicky
   abstract: Abstrakt
+  references: Literatura
+  event_page: Stránka akce
+  upcoming: Nadcházející
+  recent: Poslední
   peer_reviewed: Recenzováno
   pp: s.
   ed: ed.

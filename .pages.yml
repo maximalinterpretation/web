@@ -1,0 +1,92 @@
+# Pages CMS (https://pagescms.org): an editor for the blog in the browser.
+# Sign in at https://app.pagescms.org with GitHub and open the repository maximalinterpretation/web.
+# Saving a post commits it to GitHub; the website rebuilds itself in about a minute.
+
+media:
+  input: assets/img/blog
+  output: /assets/img/blog
+
+content:
+  - name: blog_cs
+    label: Blog (česky)
+    type: collection
+    path: cs/_posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date]
+      primary: title
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Název
+        type: string
+        required: true
+      - name: date
+        label: Datum
+        type: date
+        options:
+          format: yyyy-MM-dd
+      - name: summary
+        label: Shrnutí
+        description: Jedna nebo dvě věty do přehledu příspěvků a na úvodní stránku.
+        type: text
+        required: true
+      - name: ref
+        label: Propojení s anglickou verzí (nepovinné)
+        description: Stejný kód napište i do anglické verze téhož příspěvku, např. `post-barcelona`. Přepínač jazyků je pak propojí. Bez překladu nechte prázdné.
+        type: string
+        pattern: '^[a-z0-9-]*$'
+      - name: lang
+        type: string
+        default: cs
+        hidden: true
+      - name: body
+        label: Text
+        type: rich-text
+
+  - name: blog_en
+    label: Blog (English)
+    type: collection
+    path: _posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date]
+      primary: title
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+        options:
+          format: yyyy-MM-dd
+      - name: summary
+        label: Summary
+        description: One or two sentences for the list of posts and the home page.
+        type: text
+        required: true
+      - name: ref
+        label: Link to the Czech version (optional)
+        description: Use the same code in the Czech version of the same post, e.g. `post-barcelona`. Leave empty if there is no translation.
+        type: string
+        pattern: '^[a-z0-9-]*$'
+      - name: lang
+        type: string
+        default: en
+        hidden: true
+      - name: body
+        label: Text
+        type: rich-text
+
+settings:
+  content:
+    merge: true

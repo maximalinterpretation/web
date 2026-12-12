@@ -4,6 +4,8 @@
 # To add a publication, copy an entry of the same type and change the fields.
 # type: article | proceedings | review
 # Fields you can leave out: issue, pdf, url, isbn, editor, featured.
+# lang: cs marks a text written in Czech. abstract_en / abstract_cs: the abstract
+#   (paragraphs separated by an empty line).
 
 - id: class-power-knowledge
   type: article
@@ -20,6 +22,12 @@
   open_access: true
   peer_reviewed: true
   bibkey: zapletal2026class
+  abstract_en: |
+    In examining epistemic injustice as outlined by Fricker, I highlight its conceptual shortcomings and propose a synthesis that includes class-based inequalities. Philosophical ideas and sociological theories share similar notions of power, as found in Foucault’s analysis, Fricker’s concept of epistemic justice, and Marxist critical theories. Yet discourse on epistemic injustice too often neglects the experiences of subordinated social classes, necessitating a framework that acknowledges how they are excluded.
+
+    While most research focuses on colonialism, ethnicity, and gender, class remains underexplored. Fricker argues that certain groups face discrimination through the availability of limited conceptual resources, stigmatization, and marginalization. This hinders their understanding of political conditions. If class epistemic injustice is widely condemned, do we also grant credibility to manual workers and those living in precarious circumstances?
+
+    Deliberative democracy presupposes rational communication and consensus on discussion rules, but these can exclude subjugated classes lacking the education that transmits dominant communicative skills. Consequently, they remain marginalized. A political-sociological approach would address structural inequalities and highlight the ways dominant classes sustain privilege. By acknowledging and integrating the contributions of all social class, we can build more equitable frameworks that advance our understanding of epistemic injustice across the board.
 
 - id: structural-flaw-llm
   type: proceedings
@@ -37,7 +45,10 @@
   url: "https://pdfweb.truni.sk/katedry/kps/veda-vyskum?juvenilia-paedagogica-2026#zborniky"
   pdf: "https://pdfweb.truni.sk/download?kps/konferencie/juvenilia-paedagogica-2026-zbornik.pdf"
   open_access: true
+  lang: cs
   bibkey: zapletal2026flaw
+  abstract_cs: |
+    Tento příspěvek předkládá substantivní kritiku velkých jazykových modelů (LLM), přičemž se zaměřuje na jejich vnitřní modus operandi, nikoliv pouze na parciální nedokonalosti, jakými jsou kognitivní zkreslení či dezinformace. Vycházeje z filosofie Hannah Arendtové a sociologie Zygmunta Baumana, text argumentuje, že architektura LLM vede k systémové adiaforizaci a ztrátě morální odpovědnosti. Interakcí s modely uživatel ztrácí potřebu vnitřního dialogu („dva v jednom“), který je nezbytnou podmínkou pro skutečné myšlení a sebereflexi. Namísto hledání smyslu a snášení existenciální nejistoty dochází ke kognitivnímu outsourcingu a k uspokojování se statisticky pravděpodobnými, konformními odpověďmi. Tento proces vyúsťuje do zétetické epistémické nespravedlnosti a morálního outsourcingu, při kterém se člověk stává pouhým pasivním administrátorem algoritmických výstupů v jakési moderní algoritmické „Amtssprache“. Příspěvek varuje, že delegování kognitivních procesů na umělou inteligenci nepředstavuje pouze technologické riziko, ale především ontologické ohrožení samotné schopnosti člověka myslet, čímž se stáváme společností morálně prázdných „náměsíčníků“.
 
 - id: review-ibsen
   type: review

@@ -1,0 +1,35 @@
+{%- comment -%}
+  Collapsible abstract of a talk or publication (include.x).
+  Shows abstract_en on English pages and abstract_cs on Czech pages; when only the other
+  language exists, shows that one and says which language it is in.
+  abstract_refs: optional list of references cited in the abstract (HTML allowed, e.g. <i>).
+{%- endcomment -%}
+{%- assign _x = include.x -%}
+{%- assign _ab = nil -%}
+{%- assign _al = page.lang -%}
+{%- if page.lang == "cs" -%}
+  {%- if _x.abstract_cs -%}{%- assign _ab = _x.abstract_cs -%}{%- elsif _x.abstract_en -%}{%- assign _ab = _x.abstract_en -%}{%- assign _al = "en" -%}{%- endif -%}
+{%- else -%}
+  {%- if _x.abstract_en -%}{%- assign _ab = _x.abstract_en -%}{%- elsif _x.abstract_cs -%}{%- assign _ab = _x.abstract_cs -%}{%- assign _al = "cs" -%}{%- endif -%}
+{%- endif -%}
+{%- if _ab %}
+<details class="abstract">
+  <summary>{{ t.abstract }}{% if _al != page.lang %} ({% if _al == "cs" %}{{ t.in_czech }}{% else %}{{ t.in_english }}{% endif %}){% endif %}</summary>
+  {%- capture _html -%}{{ _ab | markdownify }}{%- endcapture -%}
+  {%- if _al == "cs" -%}
+    {%- comment -%} Czech typography: no one-letter preposition or conjunction at the end of a line. {%- endcomment -%}
+    {%- assign _html = _html | replace: " v ", " v&nbsp;" | replace: " V ", " V&nbsp;" | replace: " s ", " s&nbsp;" | replace: " S ", " S&nbsp;" | replace: " k ", " k&nbsp;" | replace: " K ", " K&nbsp;" | replace: " z ", " z&nbsp;" | replace: " Z ", " Z&nbsp;" | replace: " o ", " o&nbsp;" | replace: " O ", " O&nbsp;" | replace: " u ", " u&nbsp;" | replace: " U ", " U&nbsp;" | replace: " a ", " a&nbsp;" | replace: " i ", " i&nbsp;" -%}
+  {%- endif %}
+  <div class="abstract-text" lang="{{ _al }}">
+{{ _html }}
+  </div>
+  {%- if _x.abstract_refs %}
+  <p class="abstract-refs-h">{{ t.references }}</p>
+  <ul class="abstract-refs" lang="{{ _al }}">
+    {%- for _r in _x.abstract_refs %}
+    <li>{{ _r }}</li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}
+</details>
+{%- endif -%}

@@ -1,3 +1,16 @@
+{%- comment -%} A date in the page language; with until=…, a range such as "March 23–24, 2027" / "23.–24. března 2027". {%- endcomment -%}
 {%- assign _d = include.date -%}
+{%- assign _e = include.until -%}
 {%- assign _mi = _d | date: "%-m" | minus: 1 -%}
-{%- if page.lang == "cs" -%}{{ _d | date: "%-d" }}. {{ t.months[_mi] }} {{ _d | date: "%Y" }}{%- else -%}{{ t.months[_mi] }} {{ _d | date: "%-d" }}, {{ _d | date: "%Y" }}{%- endif -%}
+{%- if _e -%}
+  {%- assign _me = _e | date: "%-m" | minus: 1 -%}
+  {%- if page.lang == "cs" -%}
+    {%- if _me == _mi -%}{{ _d | date: "%-d" }}.–{{ _e | date: "%-d" }}. {{ t.months[_me] }} {{ _e | date: "%Y" }}
+    {%- else -%}{{ _d | date: "%-d" }}. {{ t.months[_mi] }} – {{ _e | date: "%-d" }}. {{ t.months[_me] }} {{ _e | date: "%Y" }}{%- endif -%}
+  {%- else -%}
+    {%- if _me == _mi -%}{{ t.months[_mi] }} {{ _d | date: "%-d" }}–{{ _e | date: "%-d" }}, {{ _e | date: "%Y" }}
+    {%- else -%}{{ t.months[_mi] }} {{ _d | date: "%-d" }} – {{ t.months[_me] }} {{ _e | date: "%-d" }}, {{ _e | date: "%Y" }}{%- endif -%}
+  {%- endif -%}
+{%- else -%}
+  {%- if page.lang == "cs" -%}{{ _d | date: "%-d" }}. {{ t.months[_mi] }} {{ _d | date: "%Y" }}{%- else -%}{{ t.months[_mi] }} {{ _d | date: "%-d" }}, {{ _d | date: "%Y" }}{%- endif -%}
+{%- endif -%}

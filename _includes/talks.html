@@ -1,6 +1,17 @@
 {%- include root.html -%}
-{%- assign groups = site.data.talks | group_by: "year" -%}
+{%- include talk-split.html -%}
 <p class="page-note">{{ page.note }}</p>
+{%- if upcoming.size > 0 %}
+<section class="sec year-group upcoming">
+  <h2 class="year-h">{{ t.upcoming }}</h2>
+  <div class="items">
+    {%- for k in upcoming %}
+    {% include talk.html k=k noyear=true %}
+    {%- endfor %}
+  </div>
+</section>
+{%- endif %}
+{%- assign groups = past | group_by: "year" -%}
 {%- for g in groups %}
 <section class="sec year-group">
   <h2 class="year-h">{{ g.name }}</h2>

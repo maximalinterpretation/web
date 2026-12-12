@@ -1,6 +1,46 @@
 # Talks, newest first. "lang" is the language the talk was given in.
 # kind: invited-lecture | invited-talk | public-lecture | conference
 # title_cs: the original Czech title (only for talks given in Czech).
+# date / date_end: a talk whose date (or date_end) is today or later is listed under "Upcoming".
+# abstract_en / abstract_cs: the abstract (paragraphs separated by an empty line); each page
+#   shows the abstract in its own language, or the other one with a note on the language.
+# abstract_refs: optional list of works cited in the abstract.
+
+- year: 2027
+  date: 2027-03-23
+  date_end: 2027-03-24
+  kind: conference
+  lang: en
+  title_en: "When Debiasing Is Not Enough: Large Language Models and Zetetic Injustice"
+  event_en: Workshop on Epistemic Injustice and AI, Radboud University Nijmegen
+  event_cs: Workshop on Epistemic Injustice and AI, Radboudova univerzita v Nijmegenu
+  place_en: Netherlands
+  place_cs: Nizozemsko
+  url: https://bobvantiel.github.io/epistemic-injustice-and-ai/
+  abstract_en: |
+    Work on epistemic injustice and AI mostly traces the wrong to skewed corpora, prejudiced deployment or conceptual erasure (Kay et al. 2024; Mollema 2025), and remedies target data and representation. I argue that conversational large language models (LLMs) also commit an epistemic injustice that survives such corrections because it follows from what they are optimised to do. It wrongs users neither as givers nor as receivers of knowledge, but as originators of questions.
+
+    First, epistemic conformism does not require under-representation. Miragoli (2025) ties it, and the zetetic injustice of inquiries that never begin in their own form, to the under-representation of minorities in training data. Yet next-token prediction rewards the probable and preference tuning rewards rater approval, narrowing output diversity and breeding sycophancy (Kirk et al. 2024; Sharma et al. 2024). Writing with a feedback-tuned model, unlike its base model trained on the same data, homogenises content (Padmakumar and He 2024). Even a perfectly representative corpus would pull inquiry towards the statistical centre of what has been said; a genuinely new question has no frequency in any corpus. Where algorithmic profiling fragments experience (Milano and Prunkl 2025), generative models homogenise it.
+
+    Second, the pull reaches beneath inquiry, to thinking. Arendt (1981) distinguishes knowing, which seeks truth and ends in results, from thinking, which seeks meaning in the soundless dialogue between me and myself, the “two-in-one”. Thinking starts from a felt lack, an aporia to be endured, and needs a pause in which one becomes one’s own interlocutor. An always-available partner tuned to please answers before the lack is felt and replaces the internal interlocutor with an external one. On the model of Fricker’s (2007) pre-emptive testimonial injustice, I call this *pre-emptive zetetic injustice*: the answer arrives before the user has a question of their own.
+
+    Could the LLM be the Socratic partner? No: the criterion of the two-in-one is agreement with oneself before a witness one cannot leave, whereas a chatbot can be closed at will and is optimised for approval, not consistency. Socratic prompting changes the style, not the objective.
+
+    Third, this is an injustice rather than self-inflicted deskilling: it is structural and unequally distributed. It falls hardest on questions far from the centre, minority but also heterodox and new ones, and on those for whom, amid uncritical adoption (Guest et al. 2025), an LLM is the only interlocutor at hand. Time to stop and interlocutors who do not merely please risk becoming a privilege, which bridges epistemic and distributive injustice. The wrong also conceals itself: a fluent exchange passes for one’s own understanding (Fisher et al. 2015), so, as in hermeneutical injustice, the wronged cannot name it.
+
+    Fourth, remedies must change. Debiasing, credibility calibration and “AI literacy” as better prompting leave the mechanism intact. What needs protection is the phase where questions form: assessing students and researchers on how they frame questions rather than on outputs, keeping that phase free of generative assistance, and making thinking, not prompting skill, the aim of teaching about AI.
+  abstract_refs:
+    - "Arendt, H. (1981). <i>The Life of the Mind</i> (one-volume edition). San Diego: Harcourt."
+    - "Fisher, M., Goddu, M. K., &amp; Keil, F. C. (2015). Searching for explanations: How the Internet inflates estimates of internal knowledge. <i>Journal of Experimental Psychology: General</i>, 144(3), 674–687."
+    - "Fricker, M. (2007). <i>Epistemic Injustice: Power and the Ethics of Knowing</i>. Oxford: Oxford University Press."
+    - "Guest, O., Suarez, M., Müller, B., et al. (2025). Against the uncritical adoption of ‘AI’ technologies in academia. Preprint, Zenodo. https://doi.org/10.5281/zenodo.17065099"
+    - "Kay, J., Kasirzadeh, A., &amp; Mohamed, S. (2024). Epistemic injustice in generative AI. <i>Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society</i>, 7(1), 684–697."
+    - "Kirk, R., Mediratta, I., Nalmpantis, C., Luketina, J., Hambro, E., Grefenstette, E., &amp; Raileanu, R. (2024). Understanding the effects of RLHF on LLM generalisation and diversity. <i>International Conference on Learning Representations (ICLR 2024)</i>."
+    - "Milano, S., &amp; Prunkl, C. (2025). Algorithmic profiling as a source of hermeneutical injustice. <i>Philosophical Studies</i>, 182(1), 185–203."
+    - "Miragoli, M. (2025). Conformism, ignorance &amp; injustice: AI as a tool of epistemic oppression. <i>Episteme</i>, 22(2), 522–540."
+    - "Mollema, W. J. T. (2025). A taxonomy of epistemic injustice in the context of AI and the case for generative hermeneutical erasure. arXiv:2504.07531."
+    - "Padmakumar, V., &amp; He, H. (2024). Does writing with language models reduce content diversity? <i>International Conference on Learning Representations (ICLR 2024)</i>."
+    - "Sharma, M., Tong, M., Korbak, T., Duvenaud, D., Askell, A., Bowman, S. R., et al. (2024). Towards understanding sycophancy in language models. <i>International Conference on Learning Representations (ICLR 2024)</i>."
 
 - year: 2026
   date: 2026-10-27
@@ -9,6 +49,8 @@
   title_en: "The Gatekeepers of Truth: Argumentative Fetishism and Class Marginalization in Liberal Democracies"
   event_en: CECUPS, University of Barcelona
   event_cs: CECUPS, Barcelonská univerzita
+  abstract_en: |
+    This presentation focuses on the phenomenon of epistemic injustice in contemporary liberal-discursive democracies through a continental perspective. The aim is to criticize the prevailing ideals of rational argumentative deliberation in the public sphere as being overly exclusive and leaning towards a participatory stalemate. Taking as one of its core premises Hannah Arendt’s crucial distinction between coercive cognitive truth (Verstand) and the political quest for meaning (Vernunft), the presentation critiques “argumentative fetishism” of current political discourse. It argues that reducing political debate to strict factual certainty suppresses democratic plurality and delegitimizes incisive systemic critique as inherently “irrational.” Consequently, the perspectives of subordinate social classes are systematically marginalized and misrecognized. This ultimately results in the susceptibility of the subjugated classes to political exploitation. A major paradox emerges as groups with high cultural capital are overrepresented in the left-leaning public sphere, and despite their professional commitment to emancipatory causes, they fail to adequately advocate for lower classes due to severed organic ties. The contemporary gatekeeping mentality in public debates leads to the petrification of opinions and an inability to make space for a new transformative truth.
 
 - year: 2026
   kind: public-lecture
@@ -27,6 +69,18 @@
   event_en: "Perspektivy myšlení (Perspectives of Thinking), 3rd Doctoral Conference in Philosophy"
   event_cs: "Perspektivy myšlení, 3. doktorandská konference z filosofie"
   url: https://perspektivy.flu.cas.cz/abstrakt/pojem-pokroku-v-soucasnem-longtermismu/
+  abstract_cs: |
+    Přednáška se zabývá pojmem pokroku jako implicitním, netematizovaným pozadím současného longtermistického myšlení. Vychází z předpokladu, že v těchto diskusích převládá ascendenčně-lineárně-kumulativní pojetí pokroku, které bývá prezentováno jako přirozené, racionální a vědecky neproblematické, přestože je neseno určitými ontologickými a filosoficko-dějinnými předpoklady. Přednáška proto neusiluje pouze o popis longtermismu jako etické pozice, ale o rekonstrukci implicitní filosofie dějin, která umožňuje, aby se budoucnost lidstva stala hlavním měřítkem současného jednání. Tento problém bude konkretizován především na pojetí existenčního rizika u Tobyho Orda, v němž se technologické ohrožení spojuje s představou téměř kosmického budoucího potenciálu lidstva (2020).
+
+    Výklad se soustředí na tři vzájemně propojené roviny. První tvoří problém sekularizace, tedy otázka, zda současná představa pokroku nepředstavuje sekularizovanou podobu eschatologického očekávání, v němž bezpečné vedení dějin přebírá funkci dějinné spásy. Tato rovina bude čtena také skrze Horkheimerovu kritiku subjektivního rozumu, protože právě zde se ukazuje, jaké konsekvence s sebou nese redukce rozumu na nástroj sebezáchovy, predikce a řízení budoucnosti (1999). Druhou rovinu představuje problém historicity a časové struktury longtermistického diskurzu. Pomocí Koselleckova rozlišení prostoru zkušenosti a horizontu očekávání ukážu, že Ordovo myšlení radikálně odděluje budoucnost od konkrétní historické zkušenosti a současně pracuje s pojmem lidstva jako s kolektivním singulárem (2004). Hartogův pojem presentismu pak umožňuje doplnit, že tato zdánlivě vzdálená budoucnost nemusí být skutečně otevřená, ale může být předem formována kategoriemi přítomnosti, jako jsou riziko, bezpečnost, koordinace, správa a maximalizace hodnoty (2017).
+
+    Poslední rovina se týká převodu historického a technického pokroku na pokrok morální, tedy otázky, zda a jak je růst možností člověka implicitně chápán jako základ normativního zlepšení lidstva. Benjaminova kritika kontinuálního pokroku zde umožňuje ukázat, že řeč o budoucím zlepšení může zároveň zakrývat kontinuitu utrpení, vyloučení a historické destrukce (2011). Tím se otevírá otázka, zda longtermismus nepředstavuje pouze etiku budoucnosti, ale zároveň specifickou teleologii dějin.
+  abstract_refs:
+    - "Benjamin, W. (2011). <i>O pojmu dějin</i>. In <i>Teoretické pasáže</i> (M. Ritter, přel.). Oikúmené."
+    - "Hartog, F. (2017). <i>Regimes of historicity: Presentism and experiences of time</i> (S. Brown, přel.). Columbia University Press."
+    - "Horkheimer, M. (1999). <i>Eclipse of reason</i>. Continuum."
+    - "Koselleck, R. (2004). <i>Futures past: On the semantics of historical time</i> (K. Tribe, přel.). Columbia University Press."
+    - "Ord, T. (2020). <i>The Precipice: Existential risk and the future of humanity</i>. Hachette Books."
 
 - year: 2026
   date: 2026-05-21
@@ -39,6 +93,8 @@
   place_en: Pilsen
   place_cs: Plzeň
   url: https://kfi.zcu.cz/seminare/pojem-pokroku-v-soucasnych-diskusich-o-technologickem-vylepsovani-umele-inteligence/
+  abstract_cs: |
+    Přednáška se zabývá pojmem pokroku jako implicitní a zpravidla netematizovanou kategorií současných diskusí o technologickém vylepšování umělé inteligence. Vychází z hypotézy, že v těchto debatách převládá ascendenčně-lineárně-kumulativní pojetí pokroku s teleologickým rozměrem, které omezuje prostor pro jiná chápání budoucnosti a historické změny. Pozornost bude soustředěna na tři vzájemně propojené okruhy: na problém sekularizace, tedy otázku, zda současná idea technologického pokroku nepřebírá strukturu sekularizované eschatologie, na problém historicity, zejména vztahu mezi horizontem očekávání a prostorem zkušenosti v transhumanistickém myšlení a na otázku, zda je technologický a vědecký pokrok zároveň převáděn do roviny pokroku morálního. Oproti původní podobě projektu se výzkum posunul od širšího korpusového záběru k teoretičtěji soustředěné analýze vybraných autorů. V současné fázi vzniká teoretická syntéza z děl autorů dějin filosofie, konkrétně Benjamina, Kosellecka, Hartoga a Löwitha, paralelně je také dokončován článek věnovaný Tobymu Ordovi a jeho knize The Precipice.
 
 - year: 2026
   kind: conference
@@ -48,6 +104,8 @@
   event_cs: Konference Juvenilia Paedagogica, Trnavská univerzita v Trnavě
   place_en: Slovakia
   place_cs: Slovensko
+  abstract_en: |
+    I propose examining the risks associated with large language models (LLMs) from a substantive perspective. I draw on the epistemic injustice theory, yet while the original theory focuses on the uneven distribution of knowledge, I concentrate on the process of knowledge creation. In the case of LLMs, the creation of knowledge at the individual level is disrupted. According to Hannah Arendt, thinking requires an internal dialogue, which is actually a form of Socratic dialogue. In this dialogue, the authority is not an external subject, but one’s reflective voice. From a substantive point of view, the process of thinking when using LLM is abolished by an externalisation of reflective authority. The individualisation of LLMs for a specific user does not seem to be a viable solution, as they operate on the principle of statistical probability, utilising corpora of diverse texts that also represent black-box collective authority. By eliminating the process of thinking and knowledge creation, individuals may lose their sense of responsibility for the work they have not created and lose the ability to reflect. This substantive view contrasts with the prevailing opinion that the risks of LLMs are remediable and that it is sufficient to educate society to use LLMs “correctly”, which means ethically in the academic world or effectively in the commercial sphere. These efforts overlook the core of the problem in the current historical situation, where technological developments in the epistemological sphere and uncritically accepted teleological progressivism lead to a belief in the technological completion of history.
 
 - year: 2025
   date: 2025-10-24
@@ -60,6 +118,8 @@
   place_en: Pilsen
   place_cs: Plzeň
   url: https://kfi.zcu.cz/seminare/limity-epistemickeho-internalismu-v-debatach-o-epistemicke-nespravedlnosti/
+  abstract_cs: |
+    Epistemický internalismus dal vzniknout pojmu „epistemická nespravedlnost“. Reflexe tohoto pojmu má přispět ke spravedlivější společnosti, avšak dochází k opaku, především proto, že nedostatečně reflektuje dostupnost hermeneutických zdrojů a sociální zakotvení znalosti. To se projevuje například přehnanými nároky na epistemické aktéry. Je proto vhodné zaujmout perspektivu epistemického externalismu, který uvedené faktory lépe zohledňuje.
 
 - year: 2025
   kind: conference
@@ -67,6 +127,10 @@
   title_en: "A Continental Reinterpretation of the Concept of Epistemic Injustice"
   event_en: "Za fasádou 2025 (Behind the Facade 2025), Student Conference in Sociology and Anthropology"
   event_cs: "Za fasádou 2025, studentská konference sociologie a antropologie"
+  abstract_cs: |
+    Epistemická nespravedlnost je vlivným pojmem, který získal užití zejména v sociologii, filosofii a pedagogice. Napříč tomu, že tento pojem poukazuje na dlouho přehlížený fenomén, v současné diskusi stále chybí dostatečně komplexní přístup, který by kromě předsudečných nerovností pohlížel i na hlubší konstitutivní povahu vědění. Tohle omezení je mimo jiné dáno také uzavřeností debaty do analytické filosofické tradice. Tento příspěvek proto nabízí kontinentálně-filosofickou reinterpretaci pojmu epistemické nespravedlnosti, která čerpá z německého idealismu, fenomenologie a francouzského strukturalismu, přičemž zahrnuje také afroamerickou feministickou tradici. Výsledkem syntézy jsou tři pojmy: akviziční, diskurzivní a fenomenální nespravedlnost. Zatímco akviziční nespravedlnost poukazuje na nerovnoměrné rozdělení poznávacích zdrojů, diskurzivní dimenze odkrývá mechanismy, kterými se určité perspektivy a zkušenosti vylučují z kolektivní debaty. Koncept fenomenální nespravedlnosti zdůrazňuje diskriminaci významu prožitku a tělesného vnímání pro formulaci znalosti.
+
+    Východiskem této teoretické inovace je myšlenkový rámec, jenž naznačuje, že poznání nevzniká jen pasivním vstřebáváním informací, ale je aktivním a dialogickým procesem. Právě proto je nezbytné sledovat, jak mocenské a společenské rámce formují jak naše porozumění světu, tak způsoby, jimiž se do něj zapojujeme. Kontinentální inspirace ukazuje, že k nápravě epistemických nespravedlností nestačí jen odstraňovat předsudky. Je nutné proměnit samotnou strukturu toho, co je považováno za platné poznání, a otevřít prostor různorodým znalostem. Příspěvek tak odkrývá cesty k ucelenému přístupu, který může postihnout komplexní povahu lidského vědění a současně poukázat na možnosti praktické změny skrze nové pojetí vzdělávání a politické deliberace.
 
 - year: 2025
   kind: conference
@@ -75,6 +139,19 @@
   title_cs: "Fenomenologická epistemická nespravedlnost: Merleau-Ponty a limity Frickerové"
   event_en: "Perspektivy myšlení (Perspectives of Thinking) 2025"
   event_cs: "Perspektivy myšlení 2025"
+  abstract_cs: |
+    Pojem epistemické nespravedlnosti, který Miranda Frickerová etablovala je široce diskutován v analytické filosofii (Fricker, 2007). Přestože její práce upozornila na problematiku svědecké a hermeneutické nespravedlnosti, opomíjí hlubší fenomenologické dimenze poznávání. Tento příspěvek se proto zaměřuje na reinterpretaci epistemické nespravedlnosti skrze filosofii vnímání Maurice Merleau-Pontyho, zejména jeho pojetí habitu, horizontu (champ) a spontaneity hodnotících postojů (Merleau-Ponty, 2013; Čapek, 2012).
+
+    V první části příspěvku stručně představím Merleau-Pontyho argument o primátu tělesného vnímání, které podle něj předchází abstraktnímu myšlení a diskurzivnímu poznání. Zaměřím se na to, jak tělesná zkušenost rámuje možnosti percepce, rozhodování i artikulace vědění. Tělesnost u Merleau-Pontyho aktivně strukturuje náš přístup ke světu. Habitus je utvářen minulou zkušeností a vztahem k budoucnosti, předchází reflektovanému vědění a usměrňuje naše poznávací vztahy k druhým i sobě (Čapek, 2025). V této souvislosti bude objasněno, proč právě fenomenologická zkušenost marginalizovaných skupin může fungovat jako citlivý indikátor patologických jevů ve společnosti.
+
+    Ve druhé části rozvinu pojetí fenomenologické epistemické nespravedlnosti, chápané jako zneuznání významu tělesně, sociálně a historicky zakotvené zkušenosti. Ukážu, že skrze mechanismus spontánní valorizace se ve vnímání formují motivace a hodnotící postoje, které předcházejí a ovlivňují diskurzivní rozhodnutí (Čapek, 2020). Tyto postoje nejsou čistě subjektivní, ale jsou zakotveny v sociální zkušenosti, v horizontu vnímání. Zohledním také Merleau-Pontyho myšlenku o svobodě, kde je motiv ztvrzen rozhodnutím, které jej zpětně potvrzuje – tedy oblast, kde se svoboda a poznání těsně prolínají (Čapek, 2024). Navrhuji proto pozitivní rekonstrukci vědomí utlačovaných, která by zohlednila vztah mezi vnímáním, jazykem a pojmovou strukturou vědění. Závěrem srovnám tento přístup s koncepcí Frickerové, přičemž ukážu, že její internalistická perspektiva nedostatečně reflektuje tělesné a intersubjektivní podmínky poznání.
+  abstract_refs:
+    - "Čapek, J. (2012). <i>Maurice Merleau-Ponty: Myslet podle vnímání</i>. Filosofia."
+    - "Čapek, J. (2020). Motivation et normativité: Réflexions sur le concept de liberté à partir de Merleau-Ponty. <i>Bulletin d’Analyse Phénoménologique</i>."
+    - "Čapek, J. (2024). Entscheidung im Schatten der Identität: Phänomenologie des Entscheidens und Hermeneutik der Selbstauslegung bei Paul Ricœur. In B. Liebsch, <i>Grundfragen hermeneutischer Anthropologie: Paul Ricœurs Werk im historischen Kontext: Existenz, Interpretation, Praxis, Geschichte</i>. Verlag Karl Alber."
+    - "Čapek, J. (2025). Habitual identity and transformative experience in Merleau-Ponty. In L. R. Ingerslev &amp; K. Mertens (Ed.), <i>Phenomenology of broken habits: Philosophical and psychological perspectives on habitual action</i>. Routledge/Taylor &amp; Francis Group."
+    - "Fricker, M. (2007). <i>Epistemic Injustice: Power and the Ethics of Knowing</i>. Oxford University Press."
+    - "Merleau-Ponty, M. (2013). <i>Fenomenologie vnímání</i> (J. Čapek, Přel.). Oikúmené."
 
 - year: 2025
   kind: conference
@@ -83,6 +160,10 @@
   title_cs: "Myšlení bez myslícího: Substantivní rizika velkých jazykových modelů"
   event_en: "Slova na filozofických rozcestích (Words at Philosophical Crossroads) 2025"
   event_cs: "Slova na filozofických rozcestích 2025"
+  abstract_en: |
+    The process of knowledge formation is increasingly shifting toward the dialogue between humans and Large Language Models (LLMs). This paper highlights a substantive risk inherent in this dialogue. The critique draws on a modified theory of epistemic injustice, shifting the focus from the unequal distribution of knowledge to the very process of its generation. In the context of LLMs, this process is disrupted by the externalization of reflexive authority, conceived by Hannah Arendt as the internal Socratic dialogue. Consequently, both responsibility and the capacity for reflection may be eroded, challenging the assumption that LLM-related risks can be addressed solely through user education.
+  abstract_cs: |
+    Proces vzniku znalosti se čím dál více přesouvá na pole dialogu člověka a velkého jazykového modelu. Příspěvek upozorňuje na substantivní riziko, které tento dialog nese. Kritika vychází z modifikované teorie epistemické nespravedlnosti, především přesouvá pozornost z nerovné distribuce vědění na samotný proces jeho vytváření. U LLM je tento proces narušen externalizací reflexivní autority, kterou Hannah Arendt chápe jako vnitřní sokratovský dialog. V důsledku toho může být oslabena odpovědnost i schopnost reflexe, což zpochybňuje předpoklad, že rizika LLM lze řešit pouhou edukací uživatelů.
 
 - year: 2024
   kind: conference
@@ -90,6 +171,8 @@
   title_en: "Foucault as a Critic of the Transhumanist Regime of Truth: Language Modeling"
   event_en: "“Like a Face Drawn in Sand at the Edge of the Sea”: Vicissitudes of the Posthuman Forty Years after Foucault’s Death"
   event_cs: "Konference „Like a Face Drawn in Sand at the Edge of the Sea“: Vicissitudes of the Posthuman Forty Years after Foucault’s Death"
+  abstract_en: |
+    Transhumanists maintain an optimistic outlook on the future, contending that the pursuit of human enhancement holds significant promise for the salvation of humanity. The transhumanist philosophy of history is ascendant, thus fundamentally at odds with the pessimistic perspectives espoused by Foucault. To present Foucault’s critical stance towards transhumanism, it is necessary to turn to his earlier work, The Order of Things and Archaeology of Knowledge. Transhumanists share progressive teleology; trans here stands for going beyond something. However, progression, primarily technological, could reinforce the unequal power division through the immense ability of language models to distribute knowledge, especially when the social philosophy of some of the most profound transhumanists seems rather welfarist. In addition, amidst the current trajectory of increasing societal equality, the prospect of equitably distributing transhumanist modes of being appears increasingly remote. The current transhumanist discourse is relatively wide, while it shares much in common with other progressive views scattered in public discourse. I call this optimistic view on human nature as a truth regime dispersed by a political economy of truth, which it serves. Here, a substantially reworked concept of epistemic injustice will be employed in Foucauldian analysis. The proliferation of language models helps spread this truth regime by seemingly extending access to knowledge for all. These models subsume inserted information under the umbrella of a unified knowledge system by extracting and distorting formerly idiosyncratic information. Not to mention that efficient use of these models demands a correct prompt input, so those capable of that could be exponentially advantaged against those who do not have the required linguistic capabilities. This truth regime tenaciously promotes AI technologies, which are to be conceived as restrictive and epistemically unjust ideological apparatuses.
 
 - year: 2024
   kind: conference
@@ -97,3 +180,9 @@
   title_en: "Epistemic Injustice: A Class Perspective"
   event_en: "Za fasádou 2024 (Behind the Facade 2024), Student Conference in Sociology and Anthropology"
   event_cs: "Za fasádou 2024, studentská konference sociologie a antropologie"
+  abstract_en: |
+    Certain social groups and classes face ostracization of their opinions; they are left exploited and subordinated. Individuals with specific political stances are labeled as emotional or irrational. That results in restrictions on their participation in political deliberation. This exclusion stems from assumptions about the inadequacy of these groups’ knowledge. This phenomenon gains momentum as Western societies radicalize in reaction to stress events, e.g., war or the COVID-19 pandemic. The legitimization of this ostracization is justified by its proponents by pointing to the alleged inability of the “irrationals” to follow argumentative, logical, or epistemic rules. This ostracization can result in the permanent exclusion of ostracized groups from the civil sphere or in the emergence of parallel political groups and spaces that do not derive legitimacy from the existing political system. The origin and factor of this ostracization is primarily class status; although the ostracized groups may differ, they form a homologous group united primarily by class status, which is the origin of this political inequality.
+
+    Epistemic injustice is a political philosophy’s framework that addresses a similar issue. This established theory provides a useful analytical tool. However, Fricker’s theory of epistemic injustice builds upon the foundation of analytical feminism, which recognizes strict logical, argumentation, and epistemological rules of reasoning. She mainly criticizes the unjust attribution of epistemic insufficiency, defending the capabilities of various gender, racial, and ethnic groups to obtain those. As useful as her theory may be in some respects, she forbids potential recognition of other discourses and political ontologies by this move. Based on her principles, further overlooking epistemic inequality rooted in economic and class distinctions is inevitable because knowledge of ‘correct’ reasoning rules is exclusive to certain classes, as Bourdieu and Gramsci demonstrated. Educational inequalities further worsen the epistemic injustice on the class level because insufficient education results in hermeneutical injustice, the inability to know. Furthermore, despite progress toward gender, racial, and ethnic equality, class inequalities undermining educational attainment even worsen.
+
+    As Fricker’s theory seems limited, a new approach must be delineated to tackle current issues. Whereas Fricker’s theory may seem revolutionary and progressive, similar ideas have accompanied a much longer period of Western philosophy. I propose a different approach to avoid the inability to analyze class inequalities by turning attention to Gramsci and Foucault. Gramsci’s concept of hegemony offers valuable insights into understanding epistemic injustices from a class perspective without relying on implicit reasoning rules. Gramsci avoids delving too deeply into the philosophical aspects of communication, focusing more on the sociological aspects of political opinion forming without evaluating the views' methodological rigor. Similarly, Foucault’s exploration of discourses of truth even anticipated the framework of epistemic injustice avant la lettre. Despite his renunciation of Marxism, he proposed a project to resurrect workers' knowledge. Foucault also showed us how to recognize the value of a different class opinion and understand and translate it. Combining these two approaches, I present a sociological reinterpretation of epistemic injustice, which can analyze the causes and workings of the current epistemic injustice modus. Further research on this topic is possible; even now, quantitative studies show large drops in voter turnout with respect to educational attainment. In contrast, qualitative studies can trace the problem into the thick of it by analyzing the means of such ostracization.

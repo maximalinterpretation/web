@@ -2,8 +2,8 @@
 
 education:
   - years: 2025–2029
-    degree_en: Ph.D. in Philosophy of Education (expected 2029)
-    degree_cs: Doktorské studium, Filosofie výchovy (předpokládané ukončení 2029)
+    degree_en: Ph.D. in Philosophy (expected 2029)
+    degree_cs: Doktorské studium, Filosofie (předpokládané ukončení 2029)
     school_en: Faculty of Education, Charles University, Prague
     school_cs: Pedagogická fakulta Univerzity Karlovy, Praha
     thesis_kind_en: Dissertation
@@ -60,17 +60,15 @@ education:
 interests_en:
   - Epistemic justice and injustice
   - Social epistemology
-  - Critical theory
-  - Continental philosophy (Alain Badiou, Spinoza, Marx)
+  - Critical theory of the Frankfurt School (Theodor W. Adorno)
+  - Materialist philosophy (Alain Badiou, Spinoza, Marx)
   - Philosophy of education
-  - Theory of democracy
 interests_cs:
   - Epistemická spravedlnost a nespravedlnost
   - Sociální epistemologie
-  - Kritická teorie
-  - Kontinentální filosofie (Alain Badiou, Spinoza, Marx)
+  - Kritická teorie frankfurtské školy (Theodor W. Adorno)
+  - Materialistická filosofie (Alain Badiou, Spinoza, Marx)
   - Filosofie výchovy
-  - Teorie demokracie
 
 projects:
   - years: 2027–2029
@@ -132,6 +130,12 @@ teaching:
     items_cs:
       - Příprava uchazečů k přijímacím zkouškám na vysokou školu
       - Příprava studentů prvního ročníku na vysokoškolské studium
+  - group_en: English
+    group_cs: Angličtina
+    items_en:
+      - Private English lessons (since 2016)
+    items_cs:
+      - Soukromá výuka angličtiny (od roku 2016)
 
 grants:
   - years: 2026
@@ -161,8 +165,8 @@ competence:
 languages:
   - en: "Czech: native"
     cs: "Čeština: rodilý mluvčí"
-  - en: "English: advanced"
-    cs: "Angličtina: pokročilá"
+  - en: "English: proficient"
+    cs: "Angličtina: výborná"
   - en: "German: intermediate; reading knowledge of scholarly texts"
     cs: "Němčina: středně pokročilá; porozumění odborným textům"
   - en: "Russian: four semesters of coursework"
