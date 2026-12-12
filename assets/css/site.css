@@ -277,8 +277,11 @@ ul.plain li:last-child { border-bottom: 0; }
 /* Contact */
 .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 24px clamp(36px, 6vw, 88px); }
 .contact-grid .side-h:first-child { margin-top: 0; }
-.contact-mail { font-family: var(--display); font-size: clamp(26px, 3vw, 34px); font-weight: 600; line-height: 1.2; overflow-wrap: anywhere; }
+.contact-mail { margin: 0 0 14px; font-family: var(--display); font-size: clamp(26px, 3vw, 34px); font-weight: 600; line-height: 1.2; overflow-wrap: anywhere; }
 .contact-mail a { text-decoration: none; }
+.contact-mail-alt { margin: -4px 0 18px; font-weight: 600; overflow-wrap: anywhere; }
+.contact-mail-alt a { text-decoration: none; }
+.contact-mail-alt span { color: var(--ink-2); font-size: 15.5px; font-weight: 400; margin-left: 6px; }
 .profiles { margin: 0 0 16px; padding: 0; list-style: none; }
 .profiles li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 12px 0; border-bottom: 1px solid var(--rule); }
 .profiles a { font-weight: 600; }

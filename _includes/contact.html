@@ -4,6 +4,9 @@
   <div>
     <h2 class="side-h">{{ t.email }}</h2>
     <p class="contact-mail"><a class="mail" data-u="{{ site.data.profile.email_user }}" data-d="{{ site.data.profile.email_domain }}" href="#">{{ site.data.profile.email_user }} [at] {{ site.data.profile.email_domain }}</a></p>
+    {%- for m in site.data.profile.other_emails %}
+    <p class="contact-mail-alt"><a class="mail" data-u="{{ m.user }}" data-d="{{ m.domain }}" href="#">{{ m.user }} [at] {{ m.domain }}</a> <span>{{ m[nk] }}</span></p>
+    {%- endfor %}
     <p>{{ page.mail_note }}</p>
     <h2 class="side-h">{{ page.h_address }}</h2>
     <address>

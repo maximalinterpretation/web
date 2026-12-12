@@ -2,6 +2,12 @@ name: Petr Zapletal
 # The address is put together in the browser so that spam bots do not read it.
 email_user: contact
 email_domain: petr-zapletal.com
+# Further addresses, shown on the Contact page below the main one.
+other_emails:
+  - user: petr.zapletal
+    domain: mail.muni.cz
+    note_en: Masaryk University
+    note_cs: Masarykova univerzita
 orcid: 0009-0001-3671-2507
 
 address:
