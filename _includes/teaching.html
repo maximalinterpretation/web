@@ -1,0 +1,17 @@
+{%- include root.html -%}
+{%- assign gk = "group_" | append: page.lang -%}{%- assign itk = "items_" | append: page.lang -%}
+<div class="prose">
+  <p class="lead">{{ page.lead }}</p>
+</div>
+<div class="teach">
+  {%- for g in site.data.cv.teaching %}
+  <section class="teach-group">
+    <h2>{{ g[gk] }}</h2>
+    <ul class="plain">
+      {%- for i in g[itk] %}
+      <li>{{ i }}</li>
+      {%- endfor %}
+    </ul>
+  </section>
+  {%- endfor %}
+</div>

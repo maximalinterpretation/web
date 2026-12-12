@@ -1,0 +1,26 @@
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="{{ home_url }}">
+      <span class="brand-name">Petr Zapletal</span>
+      <span class="brand-role">{{ t.role }}</span>
+    </a>
+    <nav id="nav" class="nav" aria-label="{{ t.menu }}">
+      <ul>
+        {%- for item in site.data.nav %}
+        {%- assign it = item[page.lang] %}
+        {%- assign cur = false %}
+        {%- if page.ref == item.ref %}{% assign cur = true %}{% endif %}
+        {%- if item.ref == "blog" and page.layout == "post" %}{% assign cur = true %}{% endif %}
+        <li><a href="{{ root }}{{ it.url }}"{% if cur %} aria-current="page"{% endif %}>{{ it.label }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+    <div class="lang">
+      <span class="lang-cur" aria-current="true">{{ t.this_short }}</span>
+      <a href="{{ alt_url }}" hreflang="{{ other }}" lang="{{ other }}" title="{{ t.other_name }}">{{ t.other_short }}</a>
+    </div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
+      <span class="menu-icon" aria-hidden="true"></span><span class="menu-label">{{ t.menu }}</span>
+    </button>
+  </div>
+</header>

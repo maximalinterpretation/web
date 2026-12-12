@@ -1,0 +1,128 @@
+# Interface text in both languages. Page content lives in the pages themselves.
+en:
+  locale: en_US
+  other: cs
+  other_short: CS
+  other_name: Česky
+  this_short: EN
+  skip: Skip to content
+  menu: Menu
+  home: Home
+  role: Ph.D. student in Philosophy of Education
+  affiliation: Charles University, Prague
+  description: Petr Zapletal, Ph.D. student in Philosophy of Education at Charles University in Prague. Epistemic injustice, social epistemology, critical theory.
+  photo_credit: "Photographs: Patrik Uhlíř"
+  updated: Last updated
+  rights: All rights reserved.
+  profiles: Profiles
+  email: Email
+  read_more: Read more
+  all_publications: All publications
+  all_talks: All talks
+  all_posts: All posts
+  doi: DOI
+  pdf: PDF
+  open_access: Open access
+  journal_page: Journal page
+  publisher_page: Proceedings page
+  cite: Cite
+  copy: Copy
+  copied: Copied
+  in_czech: in Czech
+  in_english: in English
+  abstract: Abstract
+  peer_reviewed: Peer-reviewed
+  pp: pp.
+  ed: ed.
+  isbn: ISBN
+  posted: Posted
+  back_to_blog: Back to the blog
+  translation: Česká verze
+  no_posts: No posts yet.
+  months: [January, February, March, April, May, June, July, August, September, October, November, December]
+  pub_types:
+    article: Journal articles
+    proceedings: Conference proceedings
+    review: Book reviews
+    wip: Work in progress
+    thesis: Theses
+  talk_kinds:
+    invited-lecture: Invited lecture
+    invited-talk: Invited talk
+    public-lecture: Public lecture
+    conference: Conference paper
+  wip_status:
+    planned: To be submitted to
+    final-draft: Final draft, to be submitted to
+  thesis_kinds:
+    phd: Ph.D. dissertation (in progress)
+    ma-in-progress: M.A. thesis (in progress)
+    ma: M.A. thesis
+    ba: B.A. thesis
+  advisor: Advisor
+  supervisor: Supervisor
+  host: Host
+
+cs:
+  locale: cs_CZ
+  other: en
+  other_short: EN
+  other_name: English
+  this_short: CS
+  skip: Přeskočit na obsah
+  menu: Menu
+  home: Úvod
+  role: Doktorand filosofie výchovy
+  affiliation: Univerzita Karlova, Praha
+  description: Petr Zapletal, doktorand filosofie výchovy na Univerzitě Karlově v Praze. Epistemická nespravedlnost, sociální epistemologie, kritická teorie.
+  photo_credit: "Fotografie: Patrik Uhlíř"
+  updated: Naposledy upraveno
+  rights: Všechna práva vyhrazena.
+  profiles: Profily
+  email: E-mail
+  read_more: Celý text
+  all_publications: Všechny publikace
+  all_talks: Všechny přednášky
+  all_posts: Všechny příspěvky
+  doi: DOI
+  pdf: PDF
+  open_access: Volně dostupné
+  journal_page: Stránka časopisu
+  publisher_page: Stránka sborníku
+  cite: Citovat
+  copy: Kopírovat
+  copied: Zkopírováno
+  in_czech: česky
+  in_english: anglicky
+  abstract: Abstrakt
+  peer_reviewed: Recenzováno
+  pp: s.
+  ed: ed.
+  isbn: ISBN
+  posted: Publikováno
+  back_to_blog: Zpět na blog
+  translation: English version
+  no_posts: Zatím tu nic není.
+  months: [ledna, února, března, dubna, května, června, července, srpna, září, října, listopadu, prosince]
+  pub_types:
+    article: Články v časopisech
+    proceedings: Příspěvky ve sbornících
+    review: Recenze
+    wip: Rozpracované texty
+    thesis: Kvalifikační práce
+  talk_kinds:
+    invited-lecture: Zvaná přednáška
+    invited-talk: Zvaná přednáška
+    public-lecture: Veřejná přednáška
+    conference: Konferenční příspěvek
+  wip_status:
+    planned: K odeslání do časopisu
+    final-draft: Finální verze, k odeslání do časopisu
+  thesis_kinds:
+    phd: Disertační práce (rozpracovaná)
+    ma-in-progress: Diplomová práce (rozpracovaná)
+    ma: Diplomová práce
+    ba: Bakalářská práce
+  advisor: Vedoucí
+  supervisor: Školitel
+  host: Hostitel

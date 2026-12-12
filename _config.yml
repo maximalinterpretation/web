@@ -1,0 +1,36 @@
+# Site settings for Jekyll / GitHub Pages
+title: Petr Zapletal
+author: Petr Zapletal
+# Public address of the site (the custom domain is set in the CNAME file)
+url: "https://petr-zapletal.com"
+baseurl: ""
+timezone: Europe/Prague
+# No theme: the site has its own layouts and styles.
+theme: null
+updated: 2026-12-12
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+plugins:
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - scripts
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: page, lang: en }
+  - scope: { path: "cs" }
+    values: { lang: cs }
+  - scope: { path: "", type: posts }
+    values: { layout: post, lang: en, permalink: "/blog/:year/:title.html" }
+  - scope: { path: "cs", type: posts }
+    values: { layout: post, lang: cs, permalink: "/cs/blog/:year/:title.html" }

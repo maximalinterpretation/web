@@ -1,0 +1,54 @@
+# Publications shown on the website, newest first.
+# Sources: CV (Nov 2026), ORCID, Masaryk University IS, ResearchGate, journal and proceedings pages (checked 12 Dec 2026).
+#
+# To add a publication, copy an entry of the same type and change the fields.
+# type: article | proceedings | review
+# Fields you can leave out: issue, pdf, url, isbn, editor, featured.
+
+- id: class-power-knowledge
+  type: article
+  featured: true
+  year: 2026
+  title: "Class, Power, and Knowledge: Toward a Broader Framework of Epistemic Justice"
+  journal: "Sociální studia / Social Studies"
+  volume: "23"
+  issue: "1"
+  pages: "59–66"
+  doi: "10.5817/SOC2025-41021"
+  url: "https://journals.muni.cz/socialni_studia/article/view/41021"
+  pdf: "https://journals.muni.cz/socialni_studia/article/view/41021/34419"
+  open_access: true
+  peer_reviewed: true
+  bibkey: zapletal2026class
+
+- id: structural-flaw-llm
+  type: proceedings
+  featured: true
+  year: 2026
+  title: "A Structural Flaw: The Substantive Epistemic Injustice of Large Language Models"
+  book: "Juvenilia Paedagogica 2026: Aktuálne teoretické a výskumné otázky pedagogiky v konceptoch dizertačných prác doktorandov"
+  book_short: "Juvenilia Paedagogica 2026"
+  editor: "Andrej Rajský"
+  publisher: "Pedagogická fakulta Trnavskej univerzity v Trnave"
+  place: "Trnava"
+  pages: "618–626"
+  doi: "10.31262/978-80-568-0987-7/2026"
+  isbn: "978-80-568-0987-7"
+  url: "https://pdfweb.truni.sk/katedry/kps/veda-vyskum?juvenilia-paedagogica-2026#zborniky"
+  pdf: "https://pdfweb.truni.sk/download?kps/konferencie/juvenilia-paedagogica-2026-zbornik.pdf"
+  open_access: true
+  bibkey: zapletal2026flaw
+
+- id: review-ibsen
+  type: review
+  featured: true
+  year: 2025
+  reviewed_title: "A Critical Theory of Global Justice: The Frankfurt School and World Society"
+  reviewed_author: "Malte Frøslee Ibsen"
+  journal: "European Journal of Cultural and Political Sociology"
+  volume: "12"
+  issue: "2"
+  pages: "214–218"
+  doi: "10.1162/ecps_r_00012"
+  url: "https://direct.mit.edu/ecps/article/12/2/214/131603/A-Critical-Theory-of-Global-Justice-The-Frankfurt"
+  bibkey: zapletal2025review

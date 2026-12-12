@@ -1,0 +1,102 @@
+{%- include root.html -%}
+{%- assign nav_cv = site.data.nav | where: "ref", "cv" | first -%}
+{%- assign nav_pubs = site.data.nav | where: "ref", "publications" | first -%}
+{%- assign nav_talks = site.data.nav | where: "ref", "talks" | first -%}
+{%- assign nav_blog = site.data.nav | where: "ref", "blog" | first -%}
+{%- assign nav_about = site.data.nav | where: "ref", "about" | first -%}
+{%- assign ik = "interests_" | append: page.lang -%}
+{%- assign phd = site.data.cv.education | first -%}
+{%- assign tk = "thesis_" | append: page.lang -%}{%- assign sk = "school_" | append: page.lang -%}{%- assign ak = "advisor_" | append: page.lang -%}
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <p class="hero-role">{{ t.role }}<br>{{ page.hero_affiliation }}</p>
+      <h1>Petr Zapletal</h1>
+      <p class="hero-lead">{{ page.hero_lead }}</p>
+      <p class="hero-actions">
+        <a class="btn" href="{{ root }}{{ nav_cv[page.lang].url }}">{{ page.btn_cv }}</a>
+        <a class="btn ghost" href="{{ root }}{{ nav_pubs[page.lang].url }}">{{ nav_pubs[page.lang].label }}</a>
+      </p>
+      <ul class="hero-links" aria-label="{{ t.profiles }}">
+        {%- for l in site.data.profile.links limit: 3 %}
+        <li><a href="{{ l.url }}">{{ l.label }}</a></li>
+        {%- endfor %}
+      </ul>
+    </div>
+    <figure class="hero-photo">
+      <picture>
+        <source type="image/webp" srcset="{{ root }}assets/img/portrait-hero-720.webp 720w, {{ root }}assets/img/portrait-hero-1200.webp 1200w" sizes="(max-width: 760px) 90vw, 480px">
+        <img src="{{ root }}assets/img/portrait-hero-720.jpg" srcset="{{ root }}assets/img/portrait-hero-720.jpg 720w, {{ root }}assets/img/portrait-hero-1200.jpg 1200w" sizes="(max-width: 760px) 90vw, 480px" width="720" height="900" alt="{{ page.photo_alt }}" fetchpriority="high">
+      </picture>
+    </figure>
+  </div>
+</section>
+
+<section class="band research">
+  <div class="wrap split">
+    <p class="question">{{ page.question }}</p>
+    <div class="research-text">
+      <h2>{{ page.h_research }}</h2>
+      {{ page.research | markdownify }}
+      <dl class="facts">
+        <div>
+          <dt>{{ page.h_dissertation }}</dt>
+          <dd><i>{{ phd[tk] }}</i>, {{ phd[sk] }}. {{ t.supervisor }}: {{ phd[ak] }}.</dd>
+        </div>
+        <div>
+          <dt>{{ page.h_interests }}</dt>
+          <dd>{{ site.data.cv[ik] | join: " · " }}</dd>
+        </div>
+      </dl>
+      <p><a class="more" href="{{ root }}{{ nav_about[page.lang].url }}">{{ page.more_about }} <span aria-hidden="true">→</span></a></p>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap">
+    <div class="band-head">
+      <h2>{{ page.h_pubs }}</h2>
+      <a class="more" href="{{ root }}{{ nav_pubs[page.lang].url }}">{{ t.all_publications }} <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="items">
+      {%- for p in site.data.publications %}{% if p.featured %}
+      {% include pub.html p=p short=true %}
+      {%- endif %}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap two">
+    <div>
+      <div class="band-head">
+        <h2>{{ page.h_talks }}</h2>
+        <a class="more" href="{{ root }}{{ nav_talks[page.lang].url }}">{{ t.all_talks }} <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="items">
+        {%- for k in site.data.talks limit: 3 %}
+        {% include talk.html k=k %}
+        {%- endfor %}
+      </div>
+    </div>
+    <div>
+      <div class="band-head">
+        <h2>{{ page.h_news }}</h2>
+        <a class="more" href="{{ root }}{{ nav_blog[page.lang].url }}">{{ t.all_posts }} <span aria-hidden="true">→</span></a>
+      </div>
+      {%- assign posts = site.posts | where: "lang", page.lang %}
+      <div class="posts">
+        {%- for post in posts limit: 3 %}
+        <article class="post-card">
+          <p class="post-date"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{% include date.html date=post.date %}</time></p>
+          <h3><a href="{{ root }}{{ post.url | remove_first: '/' }}">{{ post.title }}</a></h3>
+          <p>{{ post.summary }}</p>
+        </article>
+        {%- else %}
+        <p>{{ t.no_posts }}</p>
+        {%- endfor %}
+      </div>
+    </div>
+  </div>
+</section>

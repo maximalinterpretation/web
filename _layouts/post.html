@@ -1,0 +1,19 @@
+---
+layout: default
+---
+{%- include root.html -%}
+<section class="mast">
+  <div class="wrap">
+    <p class="mast-kicker"><a href="{{ root }}{% if page.lang == 'cs' %}cs/{% endif %}blog.html">Blog</a> · <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{% include date.html date=page.date %}</time></p>
+    <h1>{{ page.title }}</h1>
+  </div>
+</section>
+<div class="body">
+  <article class="wrap prose post">
+{{ content }}
+    <p class="post-foot">
+      <a href="{{ root }}{% if page.lang == 'cs' %}cs/{% endif %}blog.html">← {{ t.back_to_blog }}</a>
+      {%- if alt %} · <a href="{{ alt_url }}" hreflang="{{ other }}" lang="{{ other }}">{{ t.translation }}</a>{% endif %}
+    </p>
+  </article>
+</div>

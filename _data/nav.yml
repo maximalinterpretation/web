@@ -1,0 +1,25 @@
+# Main menu. "url" is relative to the site root; each item has an English and a Czech page.
+- ref: about
+  en: { label: About, url: about.html }
+  cs: { label: O mně, url: cs/o-mne.html }
+- ref: cv
+  en: { label: CV, url: cv.html }
+  cs: { label: Životopis, url: cs/zivotopis.html }
+- ref: publications
+  en: { label: Publications, url: publications.html }
+  cs: { label: Publikace, url: cs/publikace.html }
+- ref: talks
+  en: { label: Talks, url: talks.html }
+  cs: { label: Přednášky, url: cs/prednasky.html }
+- ref: teaching
+  en: { label: Teaching, url: teaching.html }
+  cs: { label: Výuka, url: cs/vyuka.html }
+- ref: projects
+  en: { label: Projects, url: projects.html }
+  cs: { label: Projekty, url: cs/projekty.html }
+- ref: blog
+  en: { label: Blog, url: blog.html }
+  cs: { label: Blog, url: cs/blog.html }
+- ref: contact
+  en: { label: Contact, url: contact.html }
+  cs: { label: Kontakt, url: cs/kontakt.html }

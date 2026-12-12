@@ -1,0 +1,45 @@
+{%- include root.html -%}
+{%- assign L = page.lang -%}
+{%- assign types = "article,proceedings,review" | split: "," -%}
+<p class="page-note">{{ page.note }}</p>
+{%- for ty in types %}
+<section class="sec">
+  <h2>{{ t.pub_types[ty] }}</h2>
+  <div class="items">
+    {%- for p in site.data.publications %}{% if p.type == ty %}
+    {% include pub.html p=p %}
+    {%- endif %}{% endfor %}
+  </div>
+</section>
+{%- endfor %}
+
+<section class="sec">
+  <h2>{{ t.pub_types.wip }}</h2>
+  <div class="items">
+    {%- for w in site.data.works.in_progress %}
+    <div class="item">
+      <p class="yr">{{ page.wip_label }}</p>
+      <div class="item-body">
+        <h3 class="item-title">{{ w.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</h3>
+        <p class="item-meta">{{ t.wip_status[w.status] }} <i>{{ w.journal }}</i>.</p>
+      </div>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="sec">
+  <h2>{{ t.pub_types.thesis }}</h2>
+  <div class="items">
+    {%- assign tk = "title_" | append: L -%}{%- assign sk = "school_" | append: L -%}{%- assign ak = "advisor_" | append: L -%}
+    {%- for th in site.data.works.theses %}
+    <div class="item">
+      <p class="yr">{{ th.years }}</p>
+      <div class="item-body">
+        <h3 class="item-title">{{ th[tk] }}</h3>
+        <p class="item-meta">{{ t.thesis_kinds[th.kind] }}, {{ th[sk] }}. {% if th.kind == "phd" %}{{ t.supervisor }}{% else %}{{ t.advisor }}{% endif %}: {{ th[ak] }}.</p>
+      </div>
+    </div>
+    {%- endfor %}
+  </div>
+</section>

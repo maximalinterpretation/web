@@ -1,0 +1,29 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.ref == "home" %}{{ site.title }}{% else %}{{ page.title }} · {{ site.title }}{% endif %}</title>
+{%- if site.preview %}
+<meta name="claude:search" content="Personal academic website of a philosophy doctoral student, with pages for biography, CV, publications, talks, teaching, projects, a blog and contact, in English with a Czech version. Deep walnut-brown bands with gilt accents and classic serif type frame a studio portrait. It resembles a scholar's homepage or faculty profile.">
+{%- endif %}
+<meta name="description" content="{{ page.description | default: t.description }}">
+<meta name="author" content="{{ site.author }}">
+<meta name="theme-color" content="#2a1d15">
+<meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+<meta property="og:title" content="{% if page.ref == 'home' %}{{ site.title }}{% else %}{{ page.title }} · {{ site.title }}{% endif %}">
+<meta property="og:description" content="{{ page.description | default: t.description }}">
+<meta property="og:locale" content="{{ t.locale }}">
+{%- if site.url != "" %}
+<link rel="canonical" href="{{ site.url }}{{ site.baseurl }}{{ page.url }}">
+<meta property="og:url" content="{{ site.url }}{{ site.baseurl }}{{ page.url }}">
+<meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/assets/img/og-image.jpg">
+<link rel="alternate" hreflang="{{ page.lang }}" href="{{ site.url }}{{ site.baseurl }}{{ page.url }}">
+{%- if alt %}
+<link rel="alternate" hreflang="{{ other }}" href="{{ site.url }}{{ site.baseurl }}{{ alt.url }}">
+{%- endif %}
+{%- endif %}
+<link rel="icon" href="{{ root }}assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{{ root }}assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="{{ root }}assets/img/apple-touch-icon.png">
+<link rel="preload" href="{{ root }}assets/fonts/source-serif-4-400-700-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ root }}assets/fonts/cormorant-garamond-500-700-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ root }}assets/css/site.css">
+<script>document.documentElement.className+=' js'</script>

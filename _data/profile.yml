@@ -1,0 +1,35 @@
+name: Petr Zapletal
+# The address is put together in the browser so that spam bots do not read it.
+email_user: petr.zapletal568
+email_domain: student.cuni.cz
+orcid: 0009-0001-3671-2507
+
+address:
+  en:
+    - Faculty of Education, Charles University
+    - Magdalény Rettigové 4
+    - 116 39 Prague 1, Czech Republic
+  cs:
+    - Pedagogická fakulta Univerzity Karlovy
+    - Magdalény Rettigové 4
+    - 116 39 Praha 1
+
+links:
+  - label: ORCID
+    url: https://orcid.org/0009-0001-3671-2507
+    note_en: Complete list of works
+    note_cs: Úplný seznam prací
+  - label: PhilPeople
+    url: https://philpeople.org/profiles/petr-zapletal-1
+    note_en: PhilPapers profile
+    note_cs: Profil na PhilPapers
+  - label: ResearchGate
+    url: https://www.researchgate.net/profile/Petr-Zapletal-4
+    note_en: Full texts and preprints
+    note_cs: Plné texty a preprinty
+  - label_en: Masaryk University
+    label_cs: Masarykova univerzita
+    url_en: https://www.muni.cz/en/people/510110-petr-zapletal
+    url_cs: https://www.muni.cz/lide/510110-petr-zapletal
+    note_en: University profile
+    note_cs: Profil na univerzitě

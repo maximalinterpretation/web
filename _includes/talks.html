@@ -1,0 +1,13 @@
+{%- include root.html -%}
+{%- assign groups = site.data.talks | group_by: "year" -%}
+<p class="page-note">{{ page.note }}</p>
+{%- for g in groups %}
+<section class="sec year-group">
+  <h2 class="year-h">{{ g.name }}</h2>
+  <div class="items">
+    {%- for k in g.items %}
+    {% include talk.html k=k noyear=true %}
+    {%- endfor %}
+  </div>
+</section>
+{%- endfor %}

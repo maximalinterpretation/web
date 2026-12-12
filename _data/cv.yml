@@ -1,0 +1,175 @@
+# Curriculum vitae in both languages (from the CV of November 2026).
+
+education:
+  - years: 2025–2029
+    degree_en: Ph.D. in Philosophy of Education (expected 2029)
+    degree_cs: Doktorské studium, Filosofie výchovy (předpokládané ukončení 2029)
+    school_en: Faculty of Education, Charles University, Prague
+    school_cs: Pedagogická fakulta Univerzity Karlovy, Praha
+    thesis_kind_en: Dissertation
+    thesis_kind_cs: Disertace
+    thesis_en: "Epistemic Injustice and Identity: Continental Perspectives"
+    thesis_cs: "Epistemická nespravedlnost a identita: kontinentální perspektivy"
+    advisor_en: Assoc. Prof. Michael Hauser
+    advisor_cs: doc. Michael Hauser
+  - years: 2024–2027
+    degree_en: M.A. in Philosophy (expected January 2027, upon passing the state final examination)
+    degree_cs: Magisterské studium, Filozofie (předpokládané ukončení v lednu 2027 po státní závěrečné zkoušce)
+    school_en: Faculty of Arts, Masaryk University, Brno
+    school_cs: Filozofická fakulta Masarykovy univerzity, Brno
+    thesis_kind_en: Thesis
+    thesis_kind_cs: Diplomová práce
+    thesis_en: "Truth Content as Event: Adorno’s Aesthetics Confronted with Badiou"
+    thesis_cs: "Pravdivostní obsah jako událost: Adornova estetika v konfrontaci s Badiouem"
+    advisor_en: Assoc. Prof. Dagmar Pichová
+    advisor_cs: doc. Dagmar Pichová
+  - years: 2023–2025
+    degree_en: M.A. in Sociology (Mgr.), conferred January 2025
+    degree_cs: Magisterské studium, Sociologie (Mgr.), ukončeno v lednu 2025
+    school_en: Faculty of Social Studies, Masaryk University, Brno
+    school_cs: Fakulta sociálních studií Masarykovy univerzity, Brno
+    thesis_kind_en: Thesis
+    thesis_kind_cs: Diplomová práce
+    thesis_en: "Epistemic Injustice as a Process of Fragmentation of the Civic Sphere"
+    thesis_cs: "Epistemická nespravedlnost jako proces fragmentace občanské sféry"
+    advisor_en: Assoc. Prof. Csaba Szaló
+    advisor_cs: doc. Csaba Szaló
+  - years: 2021–2024
+    degree_en: B.A. in Philosophy (Bc.)
+    degree_cs: Bakalářské studium, Filozofie (Bc.)
+    school_en: Faculty of Arts, Masaryk University, Brno
+    school_cs: Filozofická fakulta Masarykovy univerzity, Brno
+    thesis_kind_en: Thesis
+    thesis_kind_cs: Bakalářská práce
+    thesis_en: "Adorno’s Concept of the Culture Industry in the Twenty-First Century"
+    thesis_cs: "Adornova koncepce kulturního průmyslu v 21. století"
+    advisor_en: Prof. Daniel Špelda
+    advisor_cs: prof. Daniel Špelda
+  - years: 2020–2023
+    degree_en: B.A. in Political Science (Bc.)
+    degree_cs: Bakalářské studium, Politologie (Bc.)
+    school_en: Faculty of Social Studies, Masaryk University, Brno
+    school_cs: Fakulta sociálních studií Masarykovy univerzity, Brno
+    thesis_kind_en: Thesis
+    thesis_kind_cs: Bakalářská práce
+    thesis_en: "An Analysis of Andrej Babiš’s Speeches after the 2021 Parliamentary Elections"
+    thesis_cs: "Analýza projevů Andreje Babiše po parlamentních volbách v roce 2021"
+    advisor_en: Prof. Lubomír Kopeček
+    advisor_cs: prof. Lubomír Kopeček
+
+interests_en:
+  - Epistemic justice and injustice
+  - Social epistemology
+  - Critical theory
+  - Continental philosophy (Alain Badiou, Spinoza, Marx)
+  - Philosophy of education
+  - Theory of democracy
+interests_cs:
+  - Epistemická spravedlnost a nespravedlnost
+  - Sociální epistemologie
+  - Kritická teorie
+  - Kontinentální filosofie (Alain Badiou, Spinoza, Marx)
+  - Filosofie výchovy
+  - Teorie demokracie
+
+projects:
+  - years: 2027–2029
+    status: proposal
+    title_en: "Epistemic Justice: From Fricker to Badiou"
+    role_en: Principal investigator
+    role_cs: Hlavní řešitel
+    text_en: Project proposal to the Charles University Grant Agency (GA UK), with Assoc. Prof. Michael Hauser as project supervisor.
+    text_cs: Návrh projektu pro Grantovou agenturu Univerzity Karlovy (GA UK); školitelem projektu je doc. Michael Hauser.
+  - years: 2027–2028
+    status: proposed
+    title_en: Research stay, Princeton University
+    title_cs: Výzkumný pobyt, Princetonská univerzita
+    role_en: Visiting researcher (proposed)
+    role_cs: Hostující výzkumník (navrženo)
+    text_en: Proposed research stay with Prof. Nick Nesbitt as host.
+    text_cs: Navržený výzkumný pobyt, hostitelem je prof. Nick Nesbitt.
+  - years: 2026
+    status: done
+    title_en: Visiting doctoral researcher, University of Barcelona
+    title_cs: Hostující doktorand, Barcelonská univerzita
+    role_en: Department of Sociology
+    role_cs: Katedra sociologie
+    text_en: Supervised by Prof. Peter Wagner, October 15 to December 15, 2026.
+    text_cs: Pod vedením prof. Petera Wagnera, 15. října až 15. prosince 2026.
+  - years: 2025
+    status: done
+    title_en: "Philosophy for a Resilient Society I, II, and III"
+    title_cs: "Filosofie pro odolnou společnost I, II a III"
+    role_en: Participant
+    role_cs: Člen řešitelského týmu
+    text_en: Student research projects, Faculty of Arts, Masaryk University.
+    text_cs: Studentské výzkumné projekty, Filozofická fakulta Masarykovy univerzity.
+
+teaching:
+  - group_en: Philosophy
+    group_cs: Filosofie
+    items_en:
+      - Continental philosophy
+      - History of Philosophy I and II
+      - Close reading and interpretation of English-language philosophical texts
+    items_cs:
+      - Kontinentální filosofie
+      - Dějiny filosofie I a II
+      - Pozorná četba a interpretace anglicky psaných filosofických textů
+  - group_en: Social sciences
+    group_cs: Společenské vědy
+    items_en:
+      - Methods of the social sciences
+      - Social studies (Základy společenských věd), preparing students for secondary-school teaching
+    items_cs:
+      - Metody společenských věd
+      - Základy společenských věd pro budoucí učitele středních škol
+  - group_en: Preparing for university
+    group_cs: Příprava na vysokou školu
+    items_en:
+      - Preparation of students for university entrance
+      - Preparation of first-year students for university study
+    items_cs:
+      - Příprava uchazečů k přijímacím zkouškám na vysokou školu
+      - Příprava studentů prvního ročníku na vysokoškolské studium
+
+grants:
+  - years: 2026
+    en: Scholarship for a research stay abroad (University of Barcelona), Faculty of Education, Charles University
+    cs: Stipendium na zahraniční výzkumný pobyt (Barcelonská univerzita), Pedagogická fakulta Univerzity Karlovy
+  - years: 2026
+    en: Specific University Research (SVV) scholarship, Charles University
+    cs: Stipendium ze Specifického vysokoškolského výzkumu (SVV), Univerzita Karlova
+  - years: 2025–2026
+    en: Scholarships for research, for contributions to the department and the faculty, for teaching, and for service on the degree program board, Faculty of Arts, Masaryk University
+    cs: Stipendia za výzkum, za přínos katedře a fakultě, za výuku a za práci v radě studijního programu, Filozofická fakulta Masarykovy univerzity
+
+competence:
+  - field_en: Philosophy
+    field_cs: Filosofie
+    en: analytic and continental philosophy; ontology; philosophy and historiography of science; social and political philosophy; sociology of knowledge; philosophy of history; philosophical logic; argumentation; epistemology.
+    cs: analytická a kontinentální filosofie; ontologie; filosofie a historiografie vědy; sociální a politická filosofie; sociologie vědění; filosofie dějin; filosofická logika; argumentace; epistemologie.
+  - field_en: Sociology
+    field_cs: Sociologie
+    en: "advanced knowledge of theoretical, epistemological, and methodological issues; experience with quantitative and especially qualitative methods, including discourse analysis and the interpretation of meaning through structural hermeneutics; collaboration with researchers at the Yale Center for Cultural Sociology (CCS). Software: SPSS, ATLAS.ti."
+    cs: "pokročilá znalost teoretických, epistemologických a metodologických otázek; zkušenost s kvantitativními a především kvalitativními metodami, včetně diskurzivní analýzy a interpretace významu pomocí strukturální hermeneutiky; spolupráce s výzkumníky Yale Center for Cultural Sociology (CCS). Software: SPSS, ATLAS.ti."
+  - field_en: Political science
+    field_cs: Politologie
+    en: theory of democracy; authoritarian and totalitarian regimes in theory and practice; democratic backsliding; populism; electoral behavior and voter turnout; political marketing and communication strategies.
+    cs: teorie demokracie; autoritářské a totalitní režimy v teorii a praxi; úpadek demokracie (democratic backsliding); populismus; volební chování a volební účast; politický marketing a komunikační strategie.
+
+languages:
+  - en: "Czech: native"
+    cs: "Čeština: rodilý mluvčí"
+  - en: "English: advanced"
+    cs: "Angličtina: pokročilá"
+  - en: "German: intermediate; reading knowledge of scholarly texts"
+    cs: "Němčina: středně pokročilá; porozumění odborným textům"
+  - en: "Russian: four semesters of coursework"
+    cs: "Ruština: čtyři semestry výuky"
+  - en: "Latin: two semesters of coursework"
+    cs: "Latina: dva semestry výuky"
+  - en: "Ancient Greek: two semesters of coursework"
+    cs: "Starověká řečtina: dva semestry výuky"
+  - en: "French: two semesters of coursework"
+    cs: "Francouzština: dva semestry výuky"

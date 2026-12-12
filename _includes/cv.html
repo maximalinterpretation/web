@@ -1,0 +1,119 @@
+{%- include root.html -%}
+{%- assign L = page.lang -%}
+{%- assign cs = false -%}{%- if L == "cs" -%}{%- assign cs = true -%}{%- endif -%}
+{%- assign dk = "degree_" | append: L -%}{%- assign sk = "school_" | append: L -%}
+{%- assign tkk = "thesis_kind_" | append: L -%}{%- assign tk = "thesis_" | append: L -%}{%- assign ak = "advisor_" | append: L -%}
+{%- assign ik = "interests_" | append: L -%}
+{%- assign titk = "title_" | append: L -%}{%- assign rk = "role_" | append: L -%}{%- assign xk = "text_" | append: L -%}
+{%- assign gk = "group_" | append: L -%}{%- assign itk = "items_" | append: L -%}{%- assign fk = "field_" | append: L -%}
+<section class="sec">
+  <h2>{{ page.h.education }}</h2>
+  <div class="items">
+    {%- for e in site.data.cv.education %}
+    <div class="item">
+      <p class="yr">{{ e.years }}</p>
+      <div class="item-body">
+        <h3 class="item-title">{{ e[dk] }}</h3>
+        <p class="item-meta">{{ e[sk] }}</p>
+        <p class="item-note">{{ e[tkk] }}: <i>{{ e[tk] }}</i>. {% if cs and e.thesis_kind_en == "Dissertation" %}{{ t.supervisor }}{% else %}{{ t.advisor }}{% endif %}: {{ e[ak] }}.</p>
+      </div>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="sec">
+  <h2>{{ page.h.interests }}</h2>
+  <p class="wide">{{ site.data.cv[ik] | join: " · " }}</p>
+</section>
+
+<section class="sec">
+  <h2>{{ page.h.projects }}</h2>
+  <div class="items">
+    {%- for pr in site.data.cv.projects %}
+    <div class="item">
+      <p class="yr">{{ pr.years }}</p>
+      <div class="item-body">
+        <h3 class="item-title">{{ pr[titk] | default: pr.title_en }}</h3>
+        <p class="item-meta">{{ pr[rk] }}. {{ pr[xk] }}</p>
+      </div>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="sec">
+  <h2>{{ page.h.publications }}</h2>
+  <div class="items">
+    {%- for p in site.data.publications %}
+    {% include pub.html p=p short=true %}
+    {%- endfor %}
+    {%- for w in site.data.works.in_progress %}
+    <div class="item">
+      <p class="yr">{{ page.h.wip_year }}</p>
+      <div class="item-body">
+        <h3 class="item-title">{{ w.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</h3>
+        <p class="item-meta">{{ t.wip_status[w.status] }} <i>{{ w.journal }}</i>.</p>
+      </div>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="sec">
+  <h2>{{ page.h.talks }}</h2>
+  <div class="items">
+    {%- for k in site.data.talks %}
+    {% include talk.html k=k %}
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="sec">
+  <h2>{{ page.h.teaching }}</h2>
+  <div class="cols3">
+    {%- for g in site.data.cv.teaching %}
+    <div>
+      <h3 class="item-title">{{ g[gk] }}</h3>
+      <ul class="plain">
+        {%- for i in g[itk] %}
+        <li>{{ i }}</li>
+        {%- endfor %}
+      </ul>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="sec">
+  <h2>{{ page.h.grants }}</h2>
+  <div class="items">
+    {%- for g in site.data.cv.grants %}
+    <div class="item">
+      <p class="yr">{{ g.years }}</p>
+      <div class="item-body"><p class="item-text">{{ g[L] }}</p></div>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="sec">
+  <h2>{{ page.h.competence }}</h2>
+  <div class="items">
+    {%- for c in site.data.cv.competence %}
+    <div class="item field">
+      <p class="yr">{{ c[fk] }}</p>
+      <div class="item-body"><p class="item-text">{{ c[L] }}</p></div>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="sec">
+  <h2>{{ page.h.languages }}</h2>
+  <ul class="plain cols-list">
+    {%- for l in site.data.cv.languages %}
+    <li>{{ l[L] }}</li>
+    {%- endfor %}
+  </ul>
+</section>

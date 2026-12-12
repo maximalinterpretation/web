@@ -1,0 +1,55 @@
+# Texts in preparation and theses (shown on the Publications page).
+# Titles may contain *italics* for book titles.
+
+in_progress:
+  - title: "Fallacy Fetishism and Argumentative Injustice: Class-Coded Competence at the Threshold of Admissibility"
+    status: planned
+    journal: Social Epistemology
+  - title: "Beyond Teleology: Against the Pragmatist Reconstruction of Progress and Regression"
+    status: final-draft
+    journal: Thesis Eleven
+  - title: "A Critique of Toby Ord’s *The Precipice* through Koselleck, Hartog, and Benjamin"
+    status: final-draft
+    journal: Topoi
+
+theses:
+  - kind: phd
+    years: 2025–2029
+    title_en: "Epistemic Injustice and Identity: Continental Perspectives"
+    title_cs: "Epistemická nespravedlnost a identita: kontinentální perspektivy"
+    school_en: Faculty of Education, Charles University
+    school_cs: Pedagogická fakulta Univerzity Karlovy
+    advisor_en: Assoc. Prof. Michael Hauser
+    advisor_cs: doc. Michael Hauser
+  - kind: ma-in-progress
+    years: 2027
+    title_en: "Truth Content as Event: Adorno’s Aesthetics Confronted with Badiou"
+    title_cs: "Pravdivostní obsah jako událost: Adornova estetika v konfrontaci s Badiouem"
+    school_en: Faculty of Arts, Masaryk University
+    school_cs: Filozofická fakulta Masarykovy univerzity
+    advisor_en: Assoc. Prof. Dagmar Pichová
+    advisor_cs: doc. Dagmar Pichová
+  - kind: ma
+    years: 2025
+    title_en: "Epistemic Injustice as a Process of Fragmentation of the Civic Sphere"
+    title_cs: "Epistemická nespravedlnost jako proces fragmentace občanské sféry"
+    school_en: Faculty of Social Studies, Masaryk University
+    school_cs: Fakulta sociálních studií Masarykovy univerzity
+    advisor_en: Assoc. Prof. Csaba Szaló
+    advisor_cs: doc. Csaba Szaló
+  - kind: ba
+    years: 2024
+    title_en: "Adorno’s Concept of the Culture Industry in the Twenty-First Century"
+    title_cs: "Adornova koncepce kulturního průmyslu v 21. století"
+    school_en: Faculty of Arts, Masaryk University
+    school_cs: Filozofická fakulta Masarykovy univerzity
+    advisor_en: Prof. Daniel Špelda
+    advisor_cs: prof. Daniel Špelda
+  - kind: ba
+    years: 2023
+    title_en: "An Analysis of Andrej Babiš’s Speeches after the 2021 Parliamentary Elections"
+    title_cs: "Analýza projevů Andreje Babiše po parlamentních volbách v roce 2021"
+    school_en: Faculty of Social Studies, Masaryk University
+    school_cs: Fakulta sociálních studií Masarykovy univerzity
+    advisor_en: Prof. Lubomír Kopeček
+    advisor_cs: prof. Lubomír Kopeček

@@ -1,0 +1,99 @@
+# Talks, newest first. "lang" is the language the talk was given in.
+# kind: invited-lecture | invited-talk | public-lecture | conference
+# title_cs: the original Czech title (only for talks given in Czech).
+
+- year: 2026
+  date: 2026-10-27
+  kind: invited-lecture
+  lang: en
+  title_en: "The Gatekeepers of Truth: Argumentative Fetishism and Class Marginalization in Liberal Democracies"
+  event_en: CECUPS, University of Barcelona
+  event_cs: CECUPS, Barcelonská univerzita
+
+- year: 2026
+  kind: public-lecture
+  lang: cs
+  title_en: "AI and (In)equality?"
+  event_en: Scout Institute (Skautský institut)
+  event_cs: Skautský institut
+  place_en: Prague
+  place_cs: Praha
+
+- year: 2026
+  kind: conference
+  lang: cs
+  title_en: "The Concept of Progress in Contemporary Longtermism"
+  title_cs: "Pojem pokroku v současném longtermismu"
+  event_en: "Perspektivy myšlení (Perspectives of Thinking), 3rd Doctoral Conference in Philosophy"
+  event_cs: "Perspektivy myšlení, 3. doktorandská konference z filosofie"
+  url: https://perspektivy.flu.cas.cz/abstrakt/pojem-pokroku-v-soucasnem-longtermismu/
+
+- year: 2026
+  date: 2026-05-21
+  kind: invited-talk
+  lang: cs
+  title_en: "The Concept of Progress in Current Debates on the Technological Enhancement of Artificial Intelligence"
+  title_cs: "Pojem pokroku v současných diskusích o technologickém vylepšování umělé inteligence"
+  event_en: Doctoral Seminar, Department of Philosophy, University of West Bohemia
+  event_cs: Doktorandský seminář, Katedra filozofie, Západočeská univerzita v Plzni
+  place_en: Pilsen
+  place_cs: Plzeň
+  url: https://kfi.zcu.cz/seminare/pojem-pokroku-v-soucasnych-diskusich-o-technologickem-vylepsovani-umele-inteligence/
+
+- year: 2026
+  kind: conference
+  lang: en
+  title_en: "A Structural Flaw: The Substantive Epistemic Injustice of Large Language Models"
+  event_en: Juvenilia Paedagogica conference, Trnava University in Trnava
+  event_cs: Konference Juvenilia Paedagogica, Trnavská univerzita v Trnavě
+  place_en: Slovakia
+  place_cs: Slovensko
+
+- year: 2025
+  date: 2025-10-24
+  kind: invited-talk
+  lang: cs
+  title_en: "The Limits of Epistemic Internalism in Debates on Epistemic Injustice"
+  title_cs: "Limity epistémického internalismu v debatách o epistémické nespravedlnosti"
+  event_en: Doctoral Seminar, Department of Philosophy, University of West Bohemia
+  event_cs: Doktorandský seminář, Katedra filozofie, Západočeská univerzita v Plzni
+  place_en: Pilsen
+  place_cs: Plzeň
+  url: https://kfi.zcu.cz/seminare/limity-epistemickeho-internalismu-v-debatach-o-epistemicke-nespravedlnosti/
+
+- year: 2025
+  kind: conference
+  lang: en
+  title_en: "A Continental Reinterpretation of the Concept of Epistemic Injustice"
+  event_en: "Za fasádou 2025 (Behind the Facade 2025), Student Conference in Sociology and Anthropology"
+  event_cs: "Za fasádou 2025, studentská konference sociologie a antropologie"
+
+- year: 2025
+  kind: conference
+  lang: cs
+  title_en: "Phenomenological Epistemic Injustice: Merleau-Ponty and the Limits of Fricker"
+  title_cs: "Fenomenologická epistemická nespravedlnost: Merleau-Ponty a limity Frickerové"
+  event_en: "Perspektivy myšlení (Perspectives of Thinking) 2025"
+  event_cs: "Perspektivy myšlení 2025"
+
+- year: 2025
+  kind: conference
+  lang: cs
+  title_en: "Thinking without a Thinker: The Substantive Risks of Large Language Models"
+  title_cs: "Myšlení bez myslícího: Substantivní rizika velkých jazykových modelů"
+  event_en: "Slova na filozofických rozcestích (Words at Philosophical Crossroads) 2025"
+  event_cs: "Slova na filozofických rozcestích 2025"
+
+- year: 2024
+  kind: conference
+  lang: en
+  title_en: "Foucault as a Critic of the Transhumanist Regime of Truth: Language Modeling"
+  event_en: "“Like a Face Drawn in Sand at the Edge of the Sea”: Vicissitudes of the Posthuman Forty Years after Foucault’s Death"
+  event_cs: "Konference „Like a Face Drawn in Sand at the Edge of the Sea“: Vicissitudes of the Posthuman Forty Years after Foucault’s Death"
+
+- year: 2024
+  kind: conference
+  lang: en
+  title_en: "Epistemic Injustice: A Class Perspective"
+  event_en: "Za fasádou 2024 (Behind the Facade 2024), Student Conference in Sociology and Anthropology"
+  event_cs: "Za fasádou 2024, studentská konference sociologie a antropologie"

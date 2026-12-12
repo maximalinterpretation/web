@@ -1,0 +1,24 @@
+{%- include root.html -%}
+{%- assign lk = "label_" | append: page.lang -%}{%- assign uk = "url_" | append: page.lang -%}{%- assign nk = "note_" | append: page.lang -%}
+<div class="contact-grid">
+  <div>
+    <h2 class="side-h">{{ t.email }}</h2>
+    <p class="contact-mail"><a class="mail" data-u="{{ site.data.profile.email_user }}" data-d="{{ site.data.profile.email_domain }}" href="#">{{ site.data.profile.email_user }} [at] {{ site.data.profile.email_domain }}</a></p>
+    <p>{{ page.mail_note }}</p>
+    <h2 class="side-h">{{ page.h_address }}</h2>
+    <address>
+      {%- for line in site.data.profile.address[page.lang] %}
+      {{ line }}{% unless forloop.last %}<br>{% endunless %}
+      {%- endfor %}
+    </address>
+  </div>
+  <div>
+    <h2 class="side-h">{{ t.profiles }}</h2>
+    <ul class="profiles">
+      {%- for l in site.data.profile.links %}
+      <li><a href="{{ l[uk] | default: l.url }}">{{ l[lk] | default: l.label }}</a><span>{{ l[nk] }}</span></li>
+      {%- endfor %}
+    </ul>
+    <p class="small">ORCID iD: <a href="https://orcid.org/{{ site.data.profile.orcid }}">{{ site.data.profile.orcid }}</a></p>
+  </div>
+</div>

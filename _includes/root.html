@@ -1,0 +1,26 @@
+{%- comment -%}
+  Sets `root`: the relative path from this page to the site root (e.g. "", "../", "../../").
+  Relative links keep the site working at any address (GitHub Pages, a custom domain, a local folder).
+{%- endcomment -%}
+{%- assign _u = page.url -%}
+{%- assign _last = _u | slice: -1, 1 -%}
+{%- if _last == "/" -%}{%- assign _u = _u | append: "index.html" -%}{%- endif -%}
+{%- assign _depth = _u | split: "/" | size | minus: 2 -%}
+{%- capture root -%}{%- if _depth > 0 -%}{%- for _i in (1.._depth) -%}../{%- endfor -%}{%- endif -%}{%- endcapture -%}
+{%- if page.url == "/404.html" -%}{%- assign root = site.baseurl | append: "/" -%}{%- endif -%}
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign other = t.other -%}
+{%- assign alt = nil -%}
+{%- assign alt_url = nil -%}
+{%- if page.ref -%}
+  {%- assign alt = site.pages | where: "ref", page.ref | where: "lang", other | first -%}
+  {%- unless alt -%}{%- assign alt = site.posts | where: "ref", page.ref | where: "lang", other | first -%}{%- endunless -%}
+{%- endif -%}
+{%- if alt -%}
+  {%- assign alt_url = alt.url | remove_first: "/" | prepend: root -%}
+{%- elsif other == "cs" -%}
+  {%- assign alt_url = root | append: "cs/index.html" -%}
+{%- else -%}
+  {%- assign alt_url = root | append: "index.html" -%}
+{%- endif -%}
+{%- if page.lang == "cs" -%}{%- assign home_url = root | append: "cs/index.html" -%}{%- else -%}{%- assign home_url = root | append: "index.html" -%}{%- endif -%}

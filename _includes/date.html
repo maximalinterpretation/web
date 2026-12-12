@@ -1,0 +1,3 @@
+{%- assign _d = include.date -%}
+{%- assign _mi = _d | date: "%-m" | minus: 1 -%}
+{%- if page.lang == "cs" -%}{{ _d | date: "%-d" }}. {{ t.months[_mi] }} {{ _d | date: "%Y" }}{%- else -%}{{ t.months[_mi] }} {{ _d | date: "%-d" }}, {{ _d | date: "%Y" }}{%- endif -%}

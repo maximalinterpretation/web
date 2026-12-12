@@ -1,0 +1,41 @@
+{%- include root.html -%}
+{%- assign L = page.lang -%}
+{%- assign titk = "title_" | append: L -%}{%- assign rk = "role_" | append: L -%}{%- assign xk = "text_" | append: L -%}
+{%- assign phd = site.data.cv.education | first -%}
+{%- assign tk = "thesis_" | append: L -%}{%- assign sk = "school_" | append: L -%}{%- assign ak = "advisor_" | append: L -%}
+<section class="feature">
+  <p class="feature-kicker">{{ page.h_dissertation }} · {{ phd.years }}</p>
+  <h2>{{ phd[tk] }}</h2>
+  <p class="feature-meta">{{ phd[sk] }}. {{ t.supervisor }}: {{ phd[ak] }}.</p>
+  <div class="prose">{{ page.dissertation | markdownify }}</div>
+</section>
+
+<section class="sec">
+  <h2>{{ page.h_projects }}</h2>
+  <div class="items">
+    {%- for pr in site.data.cv.projects %}
+    <div class="item">
+      <p class="yr">{{ pr.years }}</p>
+      <div class="item-body">
+        <h3 class="item-title">{{ pr[titk] | default: pr.title_en }}</h3>
+        <p class="item-meta">{{ pr[rk] }}. {{ pr[xk] }}</p>
+        {%- if pr.status == "proposal" or pr.status == "proposed" %}
+        <p class="links"><span class="tag">{{ page.status[pr.status] }}</span></p>
+        {%- endif %}
+      </div>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="sec">
+  <h2>{{ page.h_funding }}</h2>
+  <div class="items">
+    {%- for g in site.data.cv.grants %}
+    <div class="item">
+      <p class="yr">{{ g.years }}</p>
+      <div class="item-body"><p class="item-text">{{ g[L] }}</p></div>
+    </div>
+    {%- endfor %}
+  </div>
+</section>

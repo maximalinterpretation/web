@@ -1,0 +1,23 @@
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-id">
+      <p class="foot-name">Petr Zapletal</p>
+      <p>{{ t.role }}<br>{{ t.affiliation }}</p>
+      <p><a class="mail" data-u="{{ site.data.profile.email_user }}" data-d="{{ site.data.profile.email_domain }}" href="{{ root }}{% if page.lang == 'cs' %}cs/kontakt.html{% else %}contact.html{% endif %}">{{ site.data.profile.email_user }} [at] {{ site.data.profile.email_domain }}</a></p>
+    </div>
+    <div class="foot-links">
+      <p class="foot-h">{{ t.profiles }}</p>
+      <ul>
+        {%- for l in site.data.profile.links %}
+        {%- assign lk = "label_" | append: page.lang %}{% assign uk = "url_" | append: page.lang %}
+        <li><a href="{{ l[uk] | default: l.url }}">{{ l[lk] | default: l.label }}</a></li>
+        {%- endfor %}
+      </ul>
+    </div>
+    <div class="foot-meta">
+      <p><a href="{{ alt_url }}" hreflang="{{ other }}" lang="{{ other }}">{{ t.other_name }}</a></p>
+      <p>{{ t.photo_credit }}</p>
+      <p>© {{ site.updated | date: "%Y" }} Petr Zapletal · {{ t.updated }} {% include date.html date=site.updated %}</p>
+    </div>
+  </div>
+</footer>

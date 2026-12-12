@@ -1,0 +1,16 @@
+{%- include root.html -%}
+{%- assign posts = site.posts | where: "lang", page.lang -%}
+<div class="blog-list">
+  {%- for post in posts %}
+  <article class="item post-item">
+    <p class="yr"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{% include date.html date=post.date %}</time></p>
+    <div class="item-body">
+      <h2 class="post-title"><a href="{{ root }}{{ post.url | remove_first: '/' }}">{{ post.title }}</a></h2>
+      <p>{{ post.summary }}</p>
+      <p><a class="more" href="{{ root }}{{ post.url | remove_first: '/' }}">{{ t.read_more }} <span aria-hidden="true">→</span></a></p>
+    </div>
+  </article>
+  {%- else %}
+  <p>{{ t.no_posts }}</p>
+  {%- endfor %}
+</div>

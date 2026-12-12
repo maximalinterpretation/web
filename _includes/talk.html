@@ -1,0 +1,28 @@
+{%- assign k = include.k -%}
+{%- assign ek = "event_" | append: page.lang -%}
+{%- assign pk = "place_" | append: page.lang -%}
+<article class="item talk{% if include.noyear %} noyear{% endif %}">
+  {%- unless include.noyear %}
+  <p class="yr">{{ k.year }}</p>
+  {%- endunless %}
+  <div class="item-body">
+    <h3 class="item-title"{% if page.lang == "cs" and k.title_cs %} lang="cs"{% elsif page.lang == "cs" %} lang="en"{% endif %}>
+      {%- if page.lang == "cs" and k.title_cs -%}{{ k.title_cs }}{%- else -%}{{ k.title_en }}{%- endif -%}
+    </h3>
+    {%- if page.lang == "en" and k.title_cs %}
+    <p class="item-orig" lang="cs">{{ k.title_cs }}</p>
+    {%- endif %}
+    <p class="item-meta">
+      {{- t.talk_kinds[k.kind] }}, {{ k[ek] }}{% if k[pk] %}, {{ k[pk] }}{% endif %}{% if k.date %}, {% include date.html date=k.date %}{% endif %}.
+    </p>
+    {%- assign show_lang = false -%}
+    {%- if page.lang == "en" and k.lang == "cs" %}{% assign show_lang = true %}{% endif -%}
+    {%- if page.lang == "cs" and k.lang == "en" %}{% assign show_lang = true %}{% endif -%}
+    {%- if show_lang or k.url %}
+    <p class="links">
+      {%- if show_lang %}<span class="tag">{% if k.lang == "cs" %}{{ t.in_czech }}{% else %}{{ t.in_english }}{% endif %}</span>{% endif -%}
+      {%- if k.url %}<a href="{{ k.url }}">{{ t.abstract }}</a>{% endif -%}
+    </p>
+    {%- endif %}
+  </div>
+</article>

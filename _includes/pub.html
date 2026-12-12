@@ -1,0 +1,74 @@
+{%- assign p = include.p -%}
+{%- assign cs = false -%}{%- if page.lang == "cs" -%}{%- assign cs = true -%}{%- endif -%}
+<article class="item pub" id="{{ p.id }}">
+  <p class="yr">{{ p.year }}</p>
+  <div class="item-body">
+    <h3 class="item-title">
+      {%- if p.type == "review" -%}
+        {%- if cs -%}Recenze knihy: {{ p.reviewed_author }}, <i>{{ p.reviewed_title }}</i>{%- else -%}Review of <i>{{ p.reviewed_title }}</i>, by {{ p.reviewed_author }}{%- endif -%}
+      {%- else -%}{{ p.title }}{%- endif -%}
+    </h3>
+    <p class="item-meta">
+      {%- if p.type == "proceedings" -%}
+        {%- if cs -%}In: {{ p.editor }} (ed.), <i>{{ p.book_short }}</i>. {{ p.place }}: {{ p.publisher }}, s. {{ p.pages }}.{%- else -%}In <i>{{ p.book_short }}</i>, edited by {{ p.editor }}, {{ p.pages }}. {{ p.place }}: {{ p.publisher }}.{%- endif -%}
+      {%- else -%}
+        <i>{{ p.journal }}</i> {{ p.volume }}{% if p.issue %} ({{ p.issue }}){% endif %}: {{ p.pages }}.
+      {%- endif -%}
+    </p>
+    <p class="links">
+      {%- if p.peer_reviewed %}<span class="tag">{{ t.peer_reviewed }}</span>{% endif -%}
+      {%- if p.open_access %}<span class="tag">{{ t.open_access }}</span>{% endif -%}
+      {%- if p.doi %}<a href="https://doi.org/{{ p.doi }}">DOI</a>{% endif -%}
+      {%- if p.pdf %}<a href="{{ p.pdf }}">PDF</a>{% endif -%}
+      {%- if p.url %}<a href="{{ p.url }}">{% if p.type == "proceedings" %}{{ t.publisher_page }}{% else %}{{ t.journal_page }}{% endif %}</a>{% endif -%}
+    </p>
+    {%- unless include.short %}
+    <details class="cite">
+      <summary>{{ t.cite }}</summary>
+      {%- capture ref -%}
+        {%- if cs -%}
+          {%- if p.type == "article" -%}ZAPLETAL, Petr. {{ p.title }}. <i>{{ p.journal }}</i>. {{ p.year }}, roč. {{ p.volume }}, č. {{ p.issue }}, s. {{ p.pages }}. DOI: {{ p.doi }}.
+          {%- elsif p.type == "proceedings" -%}{%- assign el = p.editor | split: " " | last -%}{%- assign ef = p.editor | remove: el | strip -%}ZAPLETAL, Petr. {{ p.title }}. In: {{ el | upcase }}, {{ ef }} (ed.). <i>{{ p.book }}</i>. {{ p.place }}: {{ p.publisher }}, {{ p.year }}, s. {{ p.pages }}. ISBN {{ p.isbn }}. DOI: {{ p.doi }}.
+          {%- elsif p.type == "review" -%}{%- assign rl = p.reviewed_author | split: " " | last -%}{%- assign rf = p.reviewed_author | remove: rl | strip -%}ZAPLETAL, Petr. Recenze: {{ rl | upcase }}, {{ rf }}. <i>{{ p.reviewed_title }}</i>. <i>{{ p.journal }}</i>. {{ p.year }}, roč. {{ p.volume }}, č. {{ p.issue }}, s. {{ p.pages }}. DOI: {{ p.doi }}.
+          {%- endif -%}
+        {%- else -%}
+          {%- if p.type == "article" -%}Zapletal, Petr. {{ p.year }}. “{{ p.title }}.” <i>{{ p.journal }}</i> {{ p.volume }} ({{ p.issue }}): {{ p.pages }}. https://doi.org/{{ p.doi }}.
+          {%- elsif p.type == "proceedings" -%}Zapletal, Petr. {{ p.year }}. “{{ p.title }}.” In <i>{{ p.book }}</i>, edited by {{ p.editor }}, {{ p.pages }}. {{ p.place }}: {{ p.publisher }}. https://doi.org/{{ p.doi }}.
+          {%- elsif p.type == "review" -%}Zapletal, Petr. {{ p.year }}. Review of <i>{{ p.reviewed_title }}</i>, by {{ p.reviewed_author }}. <i>{{ p.journal }}</i> {{ p.volume }} ({{ p.issue }}): {{ p.pages }}. https://doi.org/{{ p.doi }}.
+          {%- endif -%}
+        {%- endif -%}
+      {%- endcapture %}
+      <p class="cite-label">{% if cs %}ČSN ISO 690{% else %}Chicago (author-date){% endif %} <button class="copy" type="button" data-copy="ref-{{ p.id }}" data-done="{{ t.copied }}">{{ t.copy }}</button></p>
+      <p class="cite-text" id="ref-{{ p.id }}">{{ ref }}</p>
+      <p class="cite-label">BibTeX <button class="copy" type="button" data-copy="bib-{{ p.id }}" data-done="{{ t.copied }}">{{ t.copy }}</button></p>
+      <pre class="bib" id="bib-{{ p.id }}">
+{%- if p.type == "proceedings" -%}
+@inproceedings{ {{- p.bibkey }},
+  author    = {Zapletal, Petr},
+  title     = { {{- p.title | escape -}} },
+  booktitle = { {{- p.book | escape -}} },
+  editor    = { {{- p.editor | escape -}} },
+  publisher = { {{- p.publisher | escape -}} },
+  address   = { {{- p.place -}} },
+  year      = { {{- p.year -}} },
+  pages     = { {{- p.pages | replace: "–", "--" -}} },
+  isbn      = { {{- p.isbn -}} },
+  doi       = { {{- p.doi -}} }
+}
+{%- else -%}
+@article{ {{- p.bibkey }},
+  author  = {Zapletal, Petr},
+  title   = { {%- if p.type == "review" -%}Review of \emph{ {{- p.reviewed_title | escape -}} }, by {{ p.reviewed_author | escape }}{%- else -%}{{ p.title | escape }}{%- endif -%} },
+  journal = { {{- p.journal | escape -}} },
+  year    = { {{- p.year -}} },
+  volume  = { {{- p.volume -}} },
+  number  = { {{- p.issue -}} },
+  pages   = { {{- p.pages | replace: "–", "--" -}} },
+  doi     = { {{- p.doi -}} }
+}
+{%- endif -%}
+</pre>
+    </details>
+    {%- endunless %}
+  </div>
+</article>

@@ -1,0 +1,31 @@
+{%- include root.html -%}
+{%- assign ik = "interests_" | append: page.lang -%}
+{%- assign nav_cv = site.data.nav | where: "ref", "cv" | first -%}
+<div class="about-grid">
+  <div class="about-side">
+    <figure class="portrait">
+      <picture>
+        <source type="image/webp" srcset="{{ root }}assets/img/portrait-about-600.webp 600w, {{ root }}assets/img/portrait-about-1000.webp 1000w" sizes="(max-width: 760px) 90vw, 360px">
+        <img src="{{ root }}assets/img/portrait-about-600.jpg" srcset="{{ root }}assets/img/portrait-about-600.jpg 600w, {{ root }}assets/img/portrait-about-1000.jpg 1000w" sizes="(max-width: 760px) 90vw, 360px" width="600" height="750" alt="{{ page.photo_alt }}">
+      </picture>
+    </figure>
+    <h2 class="side-h">{{ page.h_interests }}</h2>
+    <ul class="plain">
+      {%- for i in site.data.cv[ik] %}
+      <li>{{ i }}</li>
+      {%- endfor %}
+    </ul>
+    <h2 class="side-h">{{ page.h_languages }}</h2>
+    <ul class="plain">
+      {%- for l in site.data.cv.languages %}
+      <li>{{ l[page.lang] }}</li>
+      {%- endfor %}
+    </ul>
+    <p class="side-actions">
+      <a class="more" href="{{ root }}{{ nav_cv[page.lang].url }}">{{ page.cv_link }} <span aria-hidden="true">→</span></a>
+    </p>
+  </div>
+  <div class="prose about-text">
+{{ include.body }}
+  </div>
+</div>
