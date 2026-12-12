@@ -13,6 +13,7 @@
 </section>
 {%- endfor %}
 
+{%- if site.data.works.in_progress.size > 0 %}
 <section class="sec">
   <h2>{{ t.pub_types.wip }}</h2>
   <div class="items">
@@ -27,6 +28,7 @@
     {%- endfor %}
   </div>
 </section>
+{%- endif %}
 
 <section class="sec">
   <h2>{{ t.pub_types.thesis }}</h2>

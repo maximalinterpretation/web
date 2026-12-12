@@ -1,16 +1,12 @@
 # Texts in preparation and theses (shown on the Publications page).
 # Titles may contain *italics* for book titles.
 
-in_progress:
-  - title: "Fallacy Fetishism and Argumentative Injustice: Class-Coded Competence at the Threshold of Admissibility"
-    status: planned
-    journal: Social Epistemology
-  - title: "Beyond Teleology: Against the Pragmatist Reconstruction of Progress and Regression"
-    status: final-draft
-    journal: Thesis Eleven
-  - title: "A Critique of Toby Ord’s *The Precipice* through Koselleck, Hartog, and Benjamin"
-    status: final-draft
-    journal: Topoi
+# Texts in preparation are listed under in_progress, for example:
+#   - title: "Title of the article"
+#     status: planned        # or final-draft
+#     journal: Name of the journal
+# With an empty list, the Publications page and the CV leave the section out.
+in_progress: []
 
 theses:
   - kind: phd
