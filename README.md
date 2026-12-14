@@ -59,5 +59,5 @@ Pak otevřete http://localhost:4000.
 
 ## Licence
 
-Texty a fotografie © Petr Zapletal, fotografie Patrik Uhlíř. Písma Cormorant Garamond
+Texty a fotografie © Petr Zapletal. Písma Cormorant Garamond
 a Source Serif 4 jsou pod licencí SIL Open Font License (viz `assets/fonts/`).
